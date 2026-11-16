@@ -10,13 +10,20 @@ This document tracks all primary datasets used in the Hurricane Climatology proj
 - **Description**: National Hurricane Center's North Atlantic and Northeast/North Central Pacific best track database.
 - **Provider**: NOAA / National Hurricane Center (NHC)
 - **Temporal Coverage**: 
-  - Atlantic Basin (AL): 1851 – present
+  - Atlantic Basin (AL): 1851 – present (1851–2025 in current official release)
   - East/Central Pacific Basin (EP/CP): 1949 – present
-- **Spatial Coverage**: North Atlantic Basin, Northeast & North Central Pacific
+- **Spatial Coverage**: North Atlantic Basin (AL), Northeast & North Central Pacific
 - **Temporal Resolution**: 6-hourly (00, 06, 12, 18 UTC) with supplemental landfall / peak intensity points
 - **Variables**: Storm ID, Name, Date/Time, Record Identifier, Status of System, Latitude, Longitude, Maximum Sustained Wind (kt), Minimum Central Pressure (mb), 34/50/64 kt Wind Radii by quadrant (NE, SE, SW, NW).
-- **Format**: Comma-delimited text (`.txt`)
+- **Format**: Comma-delimited hierarchical text (`.txt`)
 - **Source URL**: [https://www.nhc.noaa.gov/data/#hurdat](https://www.nhc.noaa.gov/data/#hurdat)
+- **Preserved Raw Files**:
+  - `data/raw/hurdat2/hurdat2-1851-2025-092326.txt` (7,071,568 bytes, SHA-256: `75202780ce56c8458f16fbef5fb8a026b99b00878dbb95c458211b3e6ef125b4`)
+  - `data/raw/hurdat2/hurdat2-format-atl-1851-2021.pdf` (227,296 bytes, SHA-256: `918d1b332c4b4a5a27544141cead95d375cede55b19f72503a35f3123541475e`)
+- **Audit Metrics (Atlantic 1851–2025)**:
+  - 1,988 unique storms across 175 seasons
+  - 55,524 total observations (1851-06-25 to 2025-11-01)
+  - Overlap window (1980–2025): 738 storms, 21,335 observations
 
 ### IBTrACS (NOAA NCEI)
 - **Description**: International Best Track Archive for Climate Stewardship. Merges best track data from all Regional Specialized Meteorological Centers (RSMCs) and Tropical Cyclone Warning Centers (TCWCs).
@@ -33,12 +40,15 @@ This document tracks all primary datasets used in the Hurricane Climatology proj
   - `data/raw/ibtracs/ibtracs.WP.list.v04r01.csv` (114,737,486 bytes, 249,319 rows for Western Pacific archive)
   - `data/raw/ibtracs/IBTrACS_SerialNumber_NameMapping_v04r01_20261112.txt` (977,296 bytes)
 - **Standardized Processed Datasets**:
-  - `data/processed/storms/ibtracs_storms.parquet` (4,922 rows x 17 cols, ~170 KB): One row per unique storm `sid`, start/end UTC times, duration, basin sequence, and multi-agency peak intensities.
-  - `data/processed/observations/ibtracs_observations.parquet` (306,541 rows x 174 cols, ~7.6 MB): Observation-level records, strictly typed with UTC timestamps, numeric agency winds/pressures/radii, and zero synthetic null imputation.
+  - `data/processed/ibtracs/ibtracs_na.csv` (14,119,325 bytes, SHA-256: `57558085b325f9c5bd60475ed88c2bbbe69a732bf5984998805749e957368700`): Full North Atlantic subset (41,685 rows x 174 columns, 1980–2026).
+  - `data/processed/ibtracs/ibtracs_na.parquet` (876,715 bytes, SHA-256: `dee3df914b37639507de6b57fbad3a7ae312b85efc6e30343c02b5c57d83be72`): North Atlantic Parquet dataset with exact missing value preservation.
+  - `data/processed/storms/ibtracs_storms.parquet` (4,922 rows x 17 cols, ~170 KB): Global storm metadata (1980–2025).
+  - `data/processed/observations/ibtracs_observations.parquet` (306,541 rows x 174 cols, ~7.6 MB): Global observation-level records (1980–2025).
 - **Schema & Metadata Artifacts**:
   - Extracted Units Dictionary: [docs/ibtracs_column_units.json](ibtracs_column_units.json) (174 column definitions)
   - Full Missingness & Basin Audit: [docs/ibtracs_audit_summary.md](ibtracs_audit_summary.md)
   - Invariant Validation Suite Report: [docs/ibtracs_validation_report.md](ibtracs_validation_report.md) (All 6/6 tests passed)
+  - North Atlantic Acquisition & Audit Report: [docs/north_atlantic_audit_report.md](north_atlantic_audit_report.md)
 - **Ingestion & Parsing Notes**:
   - `skiprows=[1]` is required when loading with pandas to drop the unit definitions in row 1.
   - Set `keep_default_na=False` with custom whitespace null tokens (`['', ' ', ...]`) so the North Atlantic basin code (`'NA'`) is preserved as a string rather than cast to `NaN`.
