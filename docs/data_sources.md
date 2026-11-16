@@ -1,0 +1,109 @@
+# Data Sources, Versions, and Coverage
+
+This document tracks all primary datasets used in the Hurricane Climatology project, including their source repositories, versions, temporal/spatial coverage, and retrieval notes.
+
+---
+
+## 1. Tropical Cyclone Track & Best Track Datasets
+
+### HURDAT2 (NOAA NHC)
+- **Description**: National Hurricane Center's North Atlantic and Northeast/North Central Pacific best track database.
+- **Provider**: NOAA / National Hurricane Center (NHC)
+- **Temporal Coverage**: 
+  - Atlantic Basin (AL): 1851 – present
+  - East/Central Pacific Basin (EP/CP): 1949 – present
+- **Spatial Coverage**: North Atlantic Basin, Northeast & North Central Pacific
+- **Temporal Resolution**: 6-hourly (00, 06, 12, 18 UTC) with supplemental landfall / peak intensity points
+- **Variables**: Storm ID, Name, Date/Time, Record Identifier, Status of System, Latitude, Longitude, Maximum Sustained Wind (kt), Minimum Central Pressure (mb), 34/50/64 kt Wind Radii by quadrant (NE, SE, SW, NW).
+- **Format**: Comma-delimited text (`.txt`)
+- **Source URL**: [https://www.nhc.noaa.gov/data/#hurdat](https://www.nhc.noaa.gov/data/#hurdat)
+
+### IBTrACS (NOAA NCEI)
+- **Description**: International Best Track Archive for Climate Stewardship. Merges best track data from all Regional Specialized Meteorological Centers (RSMCs) and Tropical Cyclone Warning Centers (TCWCs).
+- **Provider**: NOAA / National Centers for Environmental Information (NCEI)
+- **Version**: v04r01
+- **Temporal Coverage**: 1848 – present (global); target analysis window: 1980–2025
+- **Spatial Coverage**: Global (all ocean basins: WP, SI, EP, NA, SP, NI, SA)
+- **Temporal Resolution**: 3-hourly / 6-hourly interpolated
+- **Format**: NetCDF, CSV
+- **Source URL**: [https://www.ncei.noaa.gov/products/international-best-track-archive](https://www.ncei.noaa.gov/products/international-best-track-archive)
+- **Official CSV Directory**: [https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/](https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/)
+- **Local Preserved Datasets**:
+  - `data/raw/ibtracs/ibtracs.since1980.list.v04r01.csv` (145,369,034 bytes, 312,394 total rows, 306,541 rows across 4,922 unique storms in 1980–2025 window)
+  - `data/raw/ibtracs/ibtracs.WP.list.v04r01.csv` (114,737,486 bytes, 249,319 rows for Western Pacific archive)
+  - `data/raw/ibtracs/IBTrACS_SerialNumber_NameMapping_v04r01_20261112.txt` (977,296 bytes)
+- **Standardized Processed Datasets**:
+  - `data/processed/storms/ibtracs_storms.parquet` (4,922 rows x 17 cols, ~170 KB): One row per unique storm `sid`, start/end UTC times, duration, basin sequence, and multi-agency peak intensities.
+  - `data/processed/observations/ibtracs_observations.parquet` (306,541 rows x 174 cols, ~7.6 MB): Observation-level records, strictly typed with UTC timestamps, numeric agency winds/pressures/radii, and zero synthetic null imputation.
+- **Schema & Metadata Artifacts**:
+  - Extracted Units Dictionary: [docs/ibtracs_column_units.json](ibtracs_column_units.json) (174 column definitions)
+  - Full Missingness & Basin Audit: [docs/ibtracs_audit_summary.md](ibtracs_audit_summary.md)
+  - Invariant Validation Suite Report: [docs/ibtracs_validation_report.md](ibtracs_validation_report.md) (All 6/6 tests passed)
+- **Ingestion & Parsing Notes**:
+  - `skiprows=[1]` is required when loading with pandas to drop the unit definitions in row 1.
+  - Set `keep_default_na=False` with custom whitespace null tokens (`['', ' ', ...]`) so the North Atlantic basin code (`'NA'`) is preserved as a string rather than cast to `NaN`.
+  - Multi-basin reconciliation: 4,543 single-basin storms + (379 cross-basin storms * 2) = 5,301 total basin memberships across 4,922 unique storms.
+
+### Extended Best Track (EBT)
+- **Description**: Extended Best Track dataset providing structural and vortex parameters not historically in HURDAT2 (e.g., radius of maximum wind, eye diameter, outer closed isobar pressure and radius).
+- **Provider**: Colorado State University (CSU) / CIRA / NOAA NESDIS (Demaria et al.)
+- **Temporal Coverage**: 1988 – present (Atlantic and East Pacific)
+- **Variables**: Radius of maximum winds (RMW), radius of outermost closed isobar (ROCI), outer pressure (Poci), eye diameter, wind radii.
+- **Format**: Text / ASCII
+- **Source URL**: [https://rammb.cira.colostate.edu/research/tropical_cyclones/tc_extended_best_track_dataset/](https://rammb.cira.colostate.edu/research/tropical_cyclones/tc_extended_best_track_dataset/)
+
+### ATCF (Automated Tropical Cyclone Forecasting System)
+- **Description**: Operational deck files from the Automated Tropical Cyclone Forecasting System.
+- **Provider**: Joint Typhoon Warning Center (JTWC) / National Hurricane Center (NHC)
+- **Decks**:
+  - `a-deck`: Model forecasts and objective aids
+  - `b-deck`: Best track (in-progress operational)
+  - `f-deck`: Fixes (satellite, radar, aircraft reconnaissance)
+- **Format**: ATCF comma-separated flat files
+- **Source URL**: [https://ftp.nhc.noaa.gov/atcf/](https://ftp.nhc.noaa.gov/atcf/)
+
+---
+
+## 2. Environmental & Atmospheric Reanalysis
+
+### ERA5 Reanalysis
+- **Description**: Fifth-generation ECMWF atmospheric reanalysis of the global climate.
+- **Provider**: European Centre for Medium-Range Weather Forecasts (ECMWF) / Copernicus Climate Change Service (C3S)
+- **Temporal Coverage**: 1940 – present
+- **Spatial Resolution**: 0.25° x 0.25° (atmosphere), 37 vertical pressure levels
+- **Temporal Resolution**: Hourly
+- **Key Variables**: Sea level pressure (MSLP), 850 hPa & 200 hPa winds (vertical wind shear), mid-tropospheric relative humidity (700-500 hPa), vorticity, potential intensity proxies.
+- **Format**: GRIB / NetCDF via Copernicus CDS API
+
+### OISST (NOAA Optimum Interpolation Sea Surface Temperature)
+- **Description**: NOAA 1/4° Daily Optimum Interpolation Sea Surface Temperature (DOISST), blending satellite and in-situ observations.
+- **Provider**: NOAA / NCEI
+- **Version**: v2.1
+- **Temporal Coverage**: 1981 – present
+- **Spatial Resolution**: 0.25° global grid
+- **Temporal Resolution**: Daily
+- **Key Variables**: Sea Surface Temperature (SST), SST Anomaly
+- **Format**: NetCDF
+
+---
+
+## 3. Impact & Surface Datasets
+
+### Precipitation / Rainfall
+- **Datasets**: NOAA Stage IV / NCEP CPC Global Unified Precipitation / NASA IMERG
+- **Coverage**: Continental US (Stage IV) / Global (IMERG, CPC)
+- **Variables**: Accumulated rainfall, precipitation rates associated with TC landfalls.
+- **Format**: NetCDF, GRIB2, GeoTIFF
+
+### Storm Surge
+- **Datasets**: NOAA CO-OPS Tide Gauge High Water Marks, NOAA SLOSH model hindcasts, SURGEDAT database.
+- **Coverage**: US Atlantic and Gulf Coasts, Caribbean
+- **Variables**: Peak water level, storm surge height, inundation levels.
+- **Format**: CSV, GeoJSON, Shapefile
+
+### Damage & Socio-Economic Impacts
+- **Datasets**: NOAA NCEI Storm Events Database, Billion-Dollar Weather and Climate Disasters.
+- **Coverage**: 1950 – present (US and territories)
+- **Variables**: Direct/indirect deaths, injuries, property damage (USD normalized/adjusted for inflation), crop damage.
+- **Format**: CSV, JSON
+- **Source URL**: [https://www.ncdc.noaa.gov/stormevents/](https://www.ncdc.noaa.gov/stormevents/)

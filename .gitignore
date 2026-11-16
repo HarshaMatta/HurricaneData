@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Data Directories (keep structure & .gitkeep, ignore data files)
+data/raw/**/*
+!data/raw/**/
+!data/raw/**/.gitkeep
+
+data/processed/**/*
+!data/processed/**/
+!data/processed/**/.gitkeep
+
+data/final/**/*
+!data/final/**/
+!data/final/**/.gitkeep
+
+# Environment & API Credentials
+.env
+.env.*
+.cdsapirc
+.netrc
+
+# IDE & OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter & Testing
+.ipynb_checkpoints
+.pytest_cache/
