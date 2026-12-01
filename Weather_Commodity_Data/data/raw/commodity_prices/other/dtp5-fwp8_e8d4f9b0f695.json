@@ -1,0 +1,471 @@
+{
+  "id" : "dtp5-fwp8",
+  "name" : "Container Ocean Freight Rates",
+  "assetType" : "dataset",
+  "attribution" : "Drewry Supply Chain Advisors",
+  "attributionLink" : "https://www.drewry.co.uk/",
+  "averageRating" : 0,
+  "category" : "Container",
+  "createdAt" : 1545244041,
+  "description" : "This dataset provides a sample of spot ocean freight rates from Drewry Supply Chain  Advisors' Container Freight Rate Insight. Two trade routes in the westbound transpacific trade lane are provided.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "agtransport.usda.gov",
+  "downloadCount" : 3058,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 37359033,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1624488044,
+  "publicationGroup" : 15793701,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1793639024,
+  "rowsUpdatedBy" : "aiqt-4thn",
+  "tableId" : 18366228,
+  "totalTimesRated" : 0,
+  "viewCount" : 46869,
+  "viewLastModified" : 1793639023,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1591025758,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 3757061,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1591025747,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1591025758,
+      "failureCount" : 0,
+      "startedAt" : 1591025758,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 4623
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 543284246,
+    "name" : "Year",
+    "dataTypeName" : "text",
+    "description" : "Year",
+    "fieldName" : "year",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 74680623,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2026",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2025",
+        "count" : "60"
+      }, {
+        "item" : "2014",
+        "count" : "48"
+      }, {
+        "item" : "2013",
+        "count" : "48"
+      }, {
+        "item" : "2024",
+        "count" : "48"
+      }, {
+        "item" : "2012",
+        "count" : "44"
+      }, {
+        "item" : "2023",
+        "count" : "44"
+      }, {
+        "item" : "2016",
+        "count" : "44"
+      }, {
+        "item" : "2015",
+        "count" : "44"
+      }, {
+        "item" : "2019",
+        "count" : "42"
+      }, {
+        "item" : "2020",
+        "count" : "40"
+      }, {
+        "item" : "2026",
+        "count" : "40"
+      }, {
+        "item" : "2021",
+        "count" : "38"
+      }, {
+        "item" : "2022",
+        "count" : "36"
+      }, {
+        "item" : "2017",
+        "count" : "36"
+      }, {
+        "item" : "2018",
+        "count" : "36"
+      } ],
+      "smallest" : "2012",
+      "count" : "648",
+      "cardinality" : "648"
+    },
+    "format" : { }
+  }, {
+    "id" : 543284247,
+    "name" : "Month",
+    "dataTypeName" : "text",
+    "description" : "Month",
+    "fieldName" : "month",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 74680627,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Sep",
+      "null" : "0",
+      "top" : [ {
+        "item" : "May",
+        "count" : "64"
+      }, {
+        "item" : "Mar",
+        "count" : "64"
+      }, {
+        "item" : "Jul",
+        "count" : "60"
+      }, {
+        "item" : "Sep",
+        "count" : "60"
+      }, {
+        "item" : "Jan",
+        "count" : "58"
+      }, {
+        "item" : "Nov",
+        "count" : "56"
+      }, {
+        "item" : "Apr",
+        "count" : "54"
+      }, {
+        "item" : "Jun",
+        "count" : "52"
+      }, {
+        "item" : "Aug",
+        "count" : "48"
+      }, {
+        "item" : "Oct",
+        "count" : "48"
+      }, {
+        "item" : "Dec",
+        "count" : "42"
+      }, {
+        "item" : "Feb",
+        "count" : "42"
+      } ],
+      "smallest" : "Apr",
+      "count" : "648",
+      "cardinality" : "648"
+    },
+    "format" : { }
+  }, {
+    "id" : 543284248,
+    "name" : "Container Size",
+    "dataTypeName" : "text",
+    "description" : "Data provided for both 20-foot or 40-foot containers",
+    "fieldName" : "container_size",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 74680626,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "40ft container",
+      "null" : "0",
+      "top" : [ {
+        "item" : "40ft container",
+        "count" : "324"
+      }, {
+        "item" : "20ft container",
+        "count" : "324"
+      } ],
+      "smallest" : "20ft container",
+      "count" : "648",
+      "cardinality" : "648"
+    },
+    "format" : { }
+  }, {
+    "id" : 543284249,
+    "name" : "Origin",
+    "dataTypeName" : "text",
+    "description" : "Origin port/region for cargo transport",
+    "fieldName" : "origin",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 74680628,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "U.S. West Coast (Los Angeles)",
+      "null" : "0",
+      "top" : [ {
+        "item" : "U.S. West Coast (Los Angeles)",
+        "count" : "360"
+      }, {
+        "item" : "U.S. Mid West (Chicago)",
+        "count" : "288"
+      } ],
+      "smallest" : "U.S. Mid West (Chicago)",
+      "count" : "648",
+      "cardinality" : "648"
+    },
+    "format" : { }
+  }, {
+    "id" : 543284250,
+    "name" : "Destination",
+    "dataTypeName" : "text",
+    "description" : "Destination port for cargo transport",
+    "fieldName" : "destination_country",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 74680625,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "Shanghai",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Shanghai",
+        "count" : "648"
+      } ],
+      "smallest" : "Shanghai",
+      "count" : "648",
+      "cardinality" : "648"
+    },
+    "format" : { }
+  }, {
+    "id" : 543284251,
+    "name" : "Rate",
+    "dataTypeName" : "number",
+    "description" : "Spot ocean freight rate per container ",
+    "fieldName" : "rate",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 74680624,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2720",
+      "null" : "0",
+      "top" : [ {
+        "item" : "840",
+        "count" : "15"
+      }, {
+        "item" : "1700",
+        "count" : "14"
+      }, {
+        "item" : "750",
+        "count" : "12"
+      }, {
+        "item" : "770",
+        "count" : "12"
+      }, {
+        "item" : "820",
+        "count" : "12"
+      }, {
+        "item" : "1330",
+        "count" : "12"
+      }, {
+        "item" : "1650",
+        "count" : "11"
+      }, {
+        "item" : "640",
+        "count" : "11"
+      }, {
+        "item" : "700",
+        "count" : "10"
+      }, {
+        "item" : "710",
+        "count" : "10"
+      }, {
+        "item" : "1360",
+        "count" : "10"
+      }, {
+        "item" : "1390",
+        "count" : "9"
+      }, {
+        "item" : "1560",
+        "count" : "9"
+      }, {
+        "item" : "660",
+        "count" : "9"
+      }, {
+        "item" : "680",
+        "count" : "9"
+      }, {
+        "item" : "780",
+        "count" : "8"
+      }, {
+        "item" : "760",
+        "count" : "7"
+      }, {
+        "item" : "1490",
+        "count" : "7"
+      }, {
+        "item" : "650",
+        "count" : "7"
+      }, {
+        "item" : "630",
+        "count" : "7"
+      } ],
+      "smallest" : "454",
+      "count" : "648",
+      "cardinality" : "648"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "precision" : "0"
+    }
+  }, {
+    "id" : 543284252,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Month and year",
+    "fieldName" : "date",
+    "position" : 7,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 76830324,
+    "cachedContents" : {
+      "non_null" : "648",
+      "largest" : "2026-10-01T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2025-05-01T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2025-03-01T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2025-04-01T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2014-05-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2020-05-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2018-03-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2019-09-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2026-04-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2024-06-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2024-12-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2014-11-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2023-05-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2014-08-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2019-11-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2012-10-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2014-07-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2016-06-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2016-03-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2025-02-01T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2014-04-01T00:00:00.000",
+        "count" : "4"
+      } ],
+      "smallest" : "2012-01-01T00:00:00.000",
+      "count" : "648",
+      "cardinality" : "648"
+    },
+    "format" : {
+      "view" : "date_shortmonthy"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "custom_fields" : {
+      "Publishing" : {
+        "Contact Email" : "april.taylor@usda.gov",
+        "Publishing Schedule" : "Monthly",
+        "Data Steward" : "April Taylor"
+      },
+      "Scope" : {
+        "Temporal Unit" : "Month"
+      },
+      "Common Core" : {
+        "Contact Email" : "agtransport@usda.gov",
+        "useRestriction" : "Unrestricted",
+        "Geographic Coverage" : "United States"
+      },
+      "Source" : {
+        "Homepage" : "www.drewry.co.uk/cfri",
+        "Source" : "Drewry Supply Chain Advisors' Container Freight Rate Insight"
+      }
+    },
+    "rowLabel" : "Spot ocean freight rates for a single container transaction in the selected westbound transpacific trade routes. ",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "aiqt-4thn",
+    "displayName" : "Jesse Gastelle",
+    "screenName" : "Jesse Gastelle",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "aiqt-4thn",
+    "displayName" : "Jesse Gastelle",
+    "screenName" : "Jesse Gastelle",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "container", "ocean", "freight rates" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

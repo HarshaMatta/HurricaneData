@@ -1,0 +1,991 @@
+{
+  "id" : "g92w-8cn7",
+  "name" : "Grain Prices",
+  "assetType" : "dataset",
+  "attribution" : "USDA-AMS",
+  "averageRating" : 0,
+  "category" : "Grain",
+  "createdAt" : 1590000279,
+  "description" : "Prices are a fundamental component of exchange and have long been important to the functioning of agricultural markets. Grain prices are closely related to grain transportation, where the supply and demand for grain simultaneously determines both the price of grain, as well as the demand for grain transportation.\n\nThis data has corn, soybean, and wheat prices for a variety of locations. These include origins—such as Iowa, Minnesota, Nebraska, and many others—and destinations, such as the Pacific Northwest, Louisiana Gulf, Texas Gulf, and Atlantic Coast.\n\nThe data come from three sources: USDA-AMS Market News price reports, GeoGrain, and U.S. Wheat Associates. Links are included below. GeoGrain offers granular data for purchase. The GeoGrain data here is an average of those granular prices for a given state (and the \"Southeast\" region, which combines Arkansas, Mississippi, and Alabama).\n\nThis is one of three companion datasets. The other two are grain basis (https://agtransport.usda.gov/d/v85y-3hep) and grain price spreads (https://agtransport.usda.gov/d/an4w-mnp7). These datasets are separate, because the coverage lengths differ and missing values are removed (e.g., there needs to be a cash price and a futures price to have a basis price).",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "agtransport.usda.gov",
+  "downloadCount" : 1184,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 34324570,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1591227556,
+  "publicationGroup" : 17142012,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1794504212,
+  "rowsUpdatedBy" : "aiqt-4thn",
+  "tableId" : 17193394,
+  "totalTimesRated" : 0,
+  "viewCount" : 20979,
+  "viewLastModified" : 1794504150,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1591022883,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 2278725,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1590994060,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1591022883,
+      "failureCount" : 0,
+      "startedAt" : 1591022883,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "xrrb-7i7w",
+      "displayName" : "Peter Caffarelli"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 4623
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 472224777,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Week ending date, ranging from 2000 to the present.",
+    "fieldName" : "date",
+    "position" : 1,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 102260256,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "2026-11-06T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2020-09-04T00:00:00.000",
+        "count" : "48"
+      }, {
+        "item" : "2020-08-28T00:00:00.000",
+        "count" : "48"
+      }, {
+        "item" : "2023-07-07T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-10-21T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-04-14T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-11-11T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-04-22T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2020-09-11T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-10-07T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-10-14T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2021-11-12T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2021-11-19T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2020-08-21T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-11-04T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-04-29T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2022-10-28T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2020-09-18T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2020-09-25T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2021-11-05T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2023-07-14T00:00:00.000",
+        "count" : "47"
+      } ],
+      "smallest" : "2000-01-07T00:00:00.000",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 472224778,
+    "name" : "Week",
+    "dataTypeName" : "number",
+    "description" : "Week number calculated from the reported week ending date (Date field). Week 1 is the first week of the year with a week ending date falling on or after January 4. In other words, it is the first reported week of data which includes four days in the new year. Values range from 1 to 52 or 53, depending on the year.",
+    "fieldName" : "week",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102260252,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "53",
+      "null" : "0",
+      "top" : [ {
+        "item" : "44",
+        "count" : "803"
+      }, {
+        "item" : "12",
+        "count" : "797"
+      }, {
+        "item" : "15",
+        "count" : "797"
+      }, {
+        "item" : "29",
+        "count" : "783"
+      }, {
+        "item" : "43",
+        "count" : "783"
+      }, {
+        "item" : "33",
+        "count" : "782"
+      }, {
+        "item" : "38",
+        "count" : "782"
+      }, {
+        "item" : "32",
+        "count" : "782"
+      }, {
+        "item" : "36",
+        "count" : "781"
+      }, {
+        "item" : "31",
+        "count" : "780"
+      }, {
+        "item" : "25",
+        "count" : "779"
+      }, {
+        "item" : "34",
+        "count" : "779"
+      }, {
+        "item" : "42",
+        "count" : "779"
+      }, {
+        "item" : "39",
+        "count" : "779"
+      }, {
+        "item" : "14",
+        "count" : "778"
+      }, {
+        "item" : "37",
+        "count" : "778"
+      }, {
+        "item" : "17",
+        "count" : "776"
+      }, {
+        "item" : "28",
+        "count" : "775"
+      }, {
+        "item" : "20",
+        "count" : "775"
+      }, {
+        "item" : "19",
+        "count" : "775"
+      } ],
+      "smallest" : "1",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224779,
+    "name" : "Month",
+    "dataTypeName" : "number",
+    "description" : "Month number calculated from the reported week ending date (Date field). Week ending dates falling before the fourth day of the month are assigned to the previous month. For example, a week ending date falling on February 1st, 2nd, or 3rd would correspond to “1” (January), since there are less than four days in the reported week that fall in February. Values range from 1 through 12, where 1 refers to January, 2 to February, etc.",
+    "fieldName" : "month",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102260251,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "12",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8",
+        "count" : "3442"
+      }, {
+        "item" : "10",
+        "count" : "3422"
+      }, {
+        "item" : "5",
+        "count" : "3397"
+      }, {
+        "item" : "3",
+        "count" : "3396"
+      }, {
+        "item" : "6",
+        "count" : "3378"
+      }, {
+        "item" : "9",
+        "count" : "3372"
+      }, {
+        "item" : "4",
+        "count" : "3362"
+      }, {
+        "item" : "1",
+        "count" : "3299"
+      }, {
+        "item" : "7",
+        "count" : "3282"
+      }, {
+        "item" : "2",
+        "count" : "3020"
+      }, {
+        "item" : "11",
+        "count" : "2927"
+      }, {
+        "item" : "12",
+        "count" : "2906"
+      } ],
+      "smallest" : "1",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224780,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "description" : "Year number calculated from the reported week ending date (Date field). Week ending dates falling on or after January 4 correspond to the calendar year of the reported week. Week ending dates falling on or before January 3 correspond to the previous calendar year. For example, a week ending date falling on January 2, 2018 would be “2017.” Values range from 2000 to the present.",
+    "fieldName" : "year",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102260253,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "2026",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2023",
+        "count" : "2373"
+      }, {
+        "item" : "2024",
+        "count" : "2351"
+      }, {
+        "item" : "2022",
+        "count" : "2343"
+      }, {
+        "item" : "2025",
+        "count" : "2329"
+      }, {
+        "item" : "2020",
+        "count" : "2284"
+      }, {
+        "item" : "2021",
+        "count" : "2249"
+      }, {
+        "item" : "2026",
+        "count" : "1928"
+      }, {
+        "item" : "2000",
+        "count" : "1393"
+      }, {
+        "item" : "2019",
+        "count" : "1361"
+      }, {
+        "item" : "2001",
+        "count" : "1279"
+      }, {
+        "item" : "2002",
+        "count" : "1254"
+      }, {
+        "item" : "2004",
+        "count" : "1237"
+      }, {
+        "item" : "2005",
+        "count" : "1233"
+      }, {
+        "item" : "2003",
+        "count" : "1184"
+      }, {
+        "item" : "2011",
+        "count" : "1161"
+      }, {
+        "item" : "2006",
+        "count" : "1161"
+      }, {
+        "item" : "2010",
+        "count" : "1148"
+      }, {
+        "item" : "2007",
+        "count" : "1139"
+      }, {
+        "item" : "2017",
+        "count" : "1131"
+      }, {
+        "item" : "2016",
+        "count" : "1123"
+      } ],
+      "smallest" : "2000",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 472224781,
+    "name" : "Market Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the location (e.g., Illinois, Indiana, Iowa, Nebraska, Ohio, Pacific Northwest, etc.).",
+    "fieldName" : "market_name",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102260246,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "Washington",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Gulf - Louisiana",
+        "count" : "5411"
+      }, {
+        "item" : "Portland",
+        "count" : "4195"
+      }, {
+        "item" : "Illinois",
+        "count" : "3998"
+      }, {
+        "item" : "North Dakota",
+        "count" : "3311"
+      }, {
+        "item" : "Great Lakes - Toledo",
+        "count" : "2908"
+      }, {
+        "item" : "Nebraska",
+        "count" : "2753"
+      }, {
+        "item" : "Iowa",
+        "count" : "2748"
+      }, {
+        "item" : "Montana",
+        "count" : "2494"
+      }, {
+        "item" : "Gulf - Texas",
+        "count" : "1593"
+      }, {
+        "item" : "Oklahoma",
+        "count" : "1373"
+      }, {
+        "item" : "Great Lakes - Duluth",
+        "count" : "1153"
+      }, {
+        "item" : "Kansas",
+        "count" : "1098"
+      }, {
+        "item" : "South Dakota",
+        "count" : "1092"
+      }, {
+        "item" : "Atlantic Coast",
+        "count" : "964"
+      }, {
+        "item" : "Minnesota",
+        "count" : "735"
+      }, {
+        "item" : "Ohio",
+        "count" : "730"
+      }, {
+        "item" : "Indiana",
+        "count" : "730"
+      }, {
+        "item" : "Southeast",
+        "count" : "730"
+      }, {
+        "item" : "Washington",
+        "count" : "730"
+      }, {
+        "item" : "North Carolina",
+        "count" : "457"
+      } ],
+      "smallest" : "Atlantic Coast",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224782,
+    "name" : "Market Type",
+    "dataTypeName" : "text",
+    "description" : "Either \"Elevator Bid\" (which reflects origins) or \"30-Day to Arrive\" (which reflect destinations).",
+    "fieldName" : "market_type",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102260247,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "Elevator Bid",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Elevator Bid",
+        "count" : "22979"
+      }, {
+        "item" : "30-Day to Arrive",
+        "count" : "16224"
+      } ],
+      "smallest" : "30-Day to Arrive",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224783,
+    "name" : "Commodity",
+    "dataTypeName" : "text",
+    "description" : "The commodity: corn, soybeans, hard red winter wheat, hard red spring wheat, soft red winter wheat, soft white winter wheat, and durum wheat.",
+    "fieldName" : "commodity",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102260248,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "Soybeans",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Corn",
+        "count" : "10091"
+      }, {
+        "item" : "Soybeans",
+        "count" : "8910"
+      }, {
+        "item" : "Hard Red Winter Wheat",
+        "count" : "7442"
+      }, {
+        "item" : "Hard Red Spring Wheat",
+        "count" : "6704"
+      }, {
+        "item" : "Soft Red Winter Wheat",
+        "count" : "2953"
+      }, {
+        "item" : "Durum Wheat",
+        "count" : "1690"
+      }, {
+        "item" : "Soft White Winter Wheat",
+        "count" : "1413"
+      } ],
+      "smallest" : "Corn",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224784,
+    "name" : "Source",
+    "dataTypeName" : "text",
+    "description" : "The source for the data (an AMS Market News price report, GeoGrain, or U.S. Wheat Associates).",
+    "fieldName" : "source",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102260249,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "U.S. Wheat Associates Price Reports",
+      "null" : "0",
+      "top" : [ {
+        "item" : "GeoGrain Subscription",
+        "count" : "21887"
+      }, {
+        "item" : "USDA AMS Market News Report JO_GR850 and U.S. Wheat Associates Price Reports",
+        "count" : "5411"
+      }, {
+        "item" : "USDA AMS Market News Report JO_GR110 and U.S. Wheat Associates Price Reports",
+        "count" : "4195"
+      }, {
+        "item" : "USDA AMS Market News Report JO_GR850",
+        "count" : "3872"
+      }, {
+        "item" : "U.S. Wheat Associates Price Reports",
+        "count" : "2746"
+      }, {
+        "item" : "USDA AMS Market News Report SF_GR110",
+        "count" : "1092"
+      } ],
+      "smallest" : "GeoGrain Subscription",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224785,
+    "name" : "Latitude",
+    "dataTypeName" : "number",
+    "description" : "The latitude of the location.",
+    "fieldName" : "latitude",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102260254,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "47.84556876",
+      "null" : "0",
+      "top" : [ {
+        "item" : "30.155915499",
+        "count" : "5411"
+      }, {
+        "item" : "46.82275662",
+        "count" : "4195"
+      }, {
+        "item" : "40.375496169",
+        "count" : "3998"
+      }, {
+        "item" : "47.679480598",
+        "count" : "3311"
+      }, {
+        "item" : "41.630986264",
+        "count" : "2908"
+      }, {
+        "item" : "41.819007761",
+        "count" : "2753"
+      }, {
+        "item" : "42.291882538",
+        "count" : "2748"
+      }, {
+        "item" : "47.84556876",
+        "count" : "2494"
+      }, {
+        "item" : "28.936548032",
+        "count" : "1593"
+      }, {
+        "item" : "35.733534143",
+        "count" : "1373"
+      }, {
+        "item" : "46.754727634",
+        "count" : "1153"
+      }, {
+        "item" : "38.597245575",
+        "count" : "1098"
+      }, {
+        "item" : "44.754853034",
+        "count" : "1092"
+      }, {
+        "item" : "39.411999172",
+        "count" : "964"
+      }, {
+        "item" : "44.505294128",
+        "count" : "735"
+      }, {
+        "item" : "40.332056338",
+        "count" : "730"
+      }, {
+        "item" : "47.289352001",
+        "count" : "730"
+      }, {
+        "item" : "33.781824929",
+        "count" : "730"
+      }, {
+        "item" : "39.665215742",
+        "count" : "730"
+      }, {
+        "item" : "36.148352477",
+        "count" : "457"
+      } ],
+      "smallest" : "28.936548032",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224786,
+    "name" : "Longitude",
+    "dataTypeName" : "number",
+    "description" : "The longitude of the location.",
+    "fieldName" : "longitude",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102260255,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "-73.79947778",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-89.06658215",
+        "count" : "5411"
+      }, {
+        "item" : "-124.1003748",
+        "count" : "4195"
+      }, {
+        "item" : "-89.33530089",
+        "count" : "3998"
+      }, {
+        "item" : "-98.73413359",
+        "count" : "3311"
+      }, {
+        "item" : "-83.22451955",
+        "count" : "2908"
+      }, {
+        "item" : "-98.86763397",
+        "count" : "2753"
+      }, {
+        "item" : "-93.11318917",
+        "count" : "2748"
+      }, {
+        "item" : "-109.3523065",
+        "count" : "2494"
+      }, {
+        "item" : "-94.79742048",
+        "count" : "1593"
+      }, {
+        "item" : "-97.23598825",
+        "count" : "1373"
+      }, {
+        "item" : "-92.13952836",
+        "count" : "1153"
+      }, {
+        "item" : "-97.20768667",
+        "count" : "1098"
+      }, {
+        "item" : "-98.78348317",
+        "count" : "1092"
+      }, {
+        "item" : "-73.79947778",
+        "count" : "964"
+      }, {
+        "item" : "-94.26975669",
+        "count" : "735"
+      }, {
+        "item" : "-91.30436658",
+        "count" : "730"
+      }, {
+        "item" : "-82.94661222",
+        "count" : "730"
+      }, {
+        "item" : "-118.4913208",
+        "count" : "730"
+      }, {
+        "item" : "-85.98881864",
+        "count" : "730"
+      }, {
+        "item" : "-77.5422684",
+        "count" : "457"
+      } ],
+      "smallest" : "-124.1003748",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224787,
+    "name" : "Location",
+    "dataTypeName" : "point",
+    "description" : "The combined latitude and longitude to form a point on a map.",
+    "fieldName" : "geocoded_column",
+    "position" : 11,
+    "renderTypeName" : "point",
+    "tableColumnId" : 102260245,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -89.06658215, 30.155915499 ],
+          "type" : "Point"
+        },
+        "count" : "5411"
+      }, {
+        "item" : {
+          "coordinates" : [ -124.1003748, 46.82275662 ],
+          "type" : "Point"
+        },
+        "count" : "4195"
+      }, {
+        "item" : {
+          "coordinates" : [ -89.33530089, 40.375496169 ],
+          "type" : "Point"
+        },
+        "count" : "3998"
+      }, {
+        "item" : {
+          "coordinates" : [ -98.73413359, 47.679480598 ],
+          "type" : "Point"
+        },
+        "count" : "3311"
+      }, {
+        "item" : {
+          "coordinates" : [ -83.22451955, 41.630986264 ],
+          "type" : "Point"
+        },
+        "count" : "2908"
+      }, {
+        "item" : {
+          "coordinates" : [ -98.86763397, 41.819007761 ],
+          "type" : "Point"
+        },
+        "count" : "2753"
+      }, {
+        "item" : {
+          "coordinates" : [ -93.11318917, 42.291882538 ],
+          "type" : "Point"
+        },
+        "count" : "2748"
+      }, {
+        "item" : {
+          "coordinates" : [ -109.3523065, 47.84556876 ],
+          "type" : "Point"
+        },
+        "count" : "2494"
+      }, {
+        "item" : {
+          "coordinates" : [ -94.79742048, 28.936548032 ],
+          "type" : "Point"
+        },
+        "count" : "1593"
+      }, {
+        "item" : {
+          "coordinates" : [ -97.23598825, 35.733534143 ],
+          "type" : "Point"
+        },
+        "count" : "1373"
+      }, {
+        "item" : {
+          "coordinates" : [ -92.13952836, 46.754727634 ],
+          "type" : "Point"
+        },
+        "count" : "1153"
+      }, {
+        "item" : {
+          "coordinates" : [ -97.20768667, 38.597245575 ],
+          "type" : "Point"
+        },
+        "count" : "1098"
+      }, {
+        "item" : {
+          "coordinates" : [ -98.78348317, 44.754853034 ],
+          "type" : "Point"
+        },
+        "count" : "1092"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.79947778, 39.411999172 ],
+          "type" : "Point"
+        },
+        "count" : "964"
+      }, {
+        "item" : {
+          "coordinates" : [ -94.26975669, 44.505294128 ],
+          "type" : "Point"
+        },
+        "count" : "735"
+      }, {
+        "item" : {
+          "coordinates" : [ -85.98881864, 40.332056338 ],
+          "type" : "Point"
+        },
+        "count" : "730"
+      }, {
+        "item" : {
+          "coordinates" : [ -91.30436658, 33.781824929 ],
+          "type" : "Point"
+        },
+        "count" : "730"
+      }, {
+        "item" : {
+          "coordinates" : [ -82.94661222, 39.665215742 ],
+          "type" : "Point"
+        },
+        "count" : "730"
+      }, {
+        "item" : {
+          "coordinates" : [ -118.4913208, 47.289352001 ],
+          "type" : "Point"
+        },
+        "count" : "730"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.5422684, 36.148352477 ],
+          "type" : "Point"
+        },
+        "count" : "457"
+      } ],
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224788,
+    "name" : "Bid",
+    "dataTypeName" : "number",
+    "description" : "The price in dollars per bushel.",
+    "fieldName" : "bid",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102260250,
+    "cachedContents" : {
+      "non_null" : "39203",
+      "largest" : "549",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.7",
+        "count" : "103"
+      }, {
+        "item" : "4.2",
+        "count" : "91"
+      }, {
+        "item" : "6.5",
+        "count" : "90"
+      }, {
+        "item" : "3.43",
+        "count" : "90"
+      }, {
+        "item" : "5.99",
+        "count" : "87"
+      }, {
+        "item" : "4",
+        "count" : "86"
+      }, {
+        "item" : "4.17",
+        "count" : "85"
+      }, {
+        "item" : "5.4",
+        "count" : "85"
+      }, {
+        "item" : "3.65",
+        "count" : "85"
+      }, {
+        "item" : "4.1",
+        "count" : "84"
+      }, {
+        "item" : "3.95",
+        "count" : "83"
+      }, {
+        "item" : "3.55",
+        "count" : "83"
+      }, {
+        "item" : "4.24",
+        "count" : "82"
+      }, {
+        "item" : "4.18",
+        "count" : "81"
+      }, {
+        "item" : "4.25",
+        "count" : "80"
+      }, {
+        "item" : "6.05",
+        "count" : "80"
+      }, {
+        "item" : "4.09",
+        "count" : "80"
+      }, {
+        "item" : "4.08",
+        "count" : "79"
+      }, {
+        "item" : "4.03",
+        "count" : "79"
+      }, {
+        "item" : "4.16",
+        "count" : "78"
+      } ],
+      "smallest" : "1.31",
+      "count" : "39203",
+      "cardinality" : "39203"
+    },
+    "format" : { }
+  }, {
+    "id" : 472224789,
+    "name" : "Cb 2016 Us State 5m",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_7rrn_7wru",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102537971,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_7rrn-7wru",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "date",
+        "ascending" : false
+      } ]
+    },
+    "custom_fields" : {
+      "Publishing" : {
+        "Publishing Schedule" : "Weekly"
+      },
+      "Scope" : {
+        "Temporal Unit" : "Week",
+        "Temporal Coverage" : "2000 to present."
+      },
+      "Related Information" : {
+        "Links" : "https://www.ams.usda.gov/market-news/livestock-poultry-grain#Grain; https://geograin.com/; https://www.uswheat.org/market-and-crop-information/price-reports/"
+      }
+    },
+    "rowIdentifier" : 472224790,
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "xrrb-7i7w",
+    "displayName" : "Peter Caffarelli",
+    "screenName" : "Peter Caffarelli",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : false,
+      "expression" : {
+        "columnId" : 472224777,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "xrrb-7i7w",
+    "displayName" : "Peter Caffarelli",
+    "screenName" : "Peter Caffarelli",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "grain", "prices", "corn", "soybeans", "wheat" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

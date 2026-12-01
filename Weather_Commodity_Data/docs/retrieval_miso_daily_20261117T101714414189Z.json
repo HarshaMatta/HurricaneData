@@ -1,0 +1,902 @@
+[
+  {
+    "name": "MISO_20250101_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250101_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:05.878092+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250101_final_cdba43e8e979.csv",
+    "sha256": "cdba43e8e9796762a0500d9bca8091b2117fac2132d528e7fc6e837ca0707820",
+    "bytes": 1202004
+  },
+  {
+    "name": "MISO_20250102_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250102_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:05.879134+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250102_final_ff1a847c0e31.csv",
+    "sha256": "ff1a847c0e31b497f90ad1a83aa177e6c679ad496012ddc7174f1adb6932f99a",
+    "bytes": 1201147
+  },
+  {
+    "name": "MISO_20250103_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250103_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:05.880601+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250103_final_8dfae320e7a2.csv",
+    "sha256": "8dfae320e7a2feadc1cb33de8fea3bd82f105720f4cd88e708484b7c17e02f1b",
+    "bytes": 1199021
+  },
+  {
+    "name": "MISO_20250104_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250104_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:05.881249+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250104_final_34bc397e6f12.csv",
+    "sha256": "34bc397e6f12dab8970e35981cde0fa20646f7a92a4d3bb3d8627b6dd8c58a2e",
+    "bytes": 1204922
+  },
+  {
+    "name": "MISO_20250105_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250105_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:05.882065+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250105_final_7d95fba73a0f.csv",
+    "sha256": "7d95fba73a0f964c21b5ef7ec7780ab9c4c004c7a594457ac50d888a251e06d1",
+    "bytes": 1222630
+  },
+  {
+    "name": "MISO_20250106_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250106_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:09.569375+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250106_final_e70582f3cc53.csv",
+    "sha256": "e70582f3cc5332264c1dd2c9043970f31ffac969a266fb57516e1c0b030bf80c",
+    "bytes": 1198349
+  },
+  {
+    "name": "MISO_20250107_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250107_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:09.588081+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250107_final_eb5ffa671331.csv",
+    "sha256": "eb5ffa671331130c27f1a2a3d22fbfcac7afd19225ee4244f39cb323c7843c88",
+    "bytes": 1198286
+  },
+  {
+    "name": "MISO_20250108_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250108_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:09.588705+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250108_final_8c6e044ad9cb.csv",
+    "sha256": "8c6e044ad9cb1e3987e266e23198180ad489829002de9984aa2b372b95bd10c0",
+    "bytes": 1210673
+  },
+  {
+    "name": "MISO_20250109_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250109_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:09.609828+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250109_final_be4e3e9460e1.csv",
+    "sha256": "be4e3e9460e10cd0ae613aa3eadb0820e85635096bfc8b301d135044d8db79b7",
+    "bytes": 1216481
+  },
+  {
+    "name": "MISO_20250110_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250110_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:09.617258+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250110_final_f561ea1cd821.csv",
+    "sha256": "f561ea1cd8214d2bf4ea73875915e86f2cf92ddd86cd561566e03757d597d3ab",
+    "bytes": 1209713
+  },
+  {
+    "name": "MISO_20250111_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250111_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:12.866492+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250111_final_cfb04cb0ddc7.csv",
+    "sha256": "cfb04cb0ddc7dea3055d95cbb4f1a45c6efae2c37cabb5bd6e6181fa19c87725",
+    "bytes": 1219942
+  },
+  {
+    "name": "MISO_20250112_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250112_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:12.950522+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250112_final_1fc49972af59.csv",
+    "sha256": "1fc49972af596dd9d42ac6d91cd0a25db72dbc693b3e03bca8c07a89314da6f4",
+    "bytes": 1221046
+  },
+  {
+    "name": "MISO_20250113_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250113_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:12.951771+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250113_final_3020ab9adb08.csv",
+    "sha256": "3020ab9adb08dbf55acf3cb2989866445c85acca60980e520c0e46962bd2a56b",
+    "bytes": 1234664
+  },
+  {
+    "name": "MISO_20250114_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250114_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:12.985302+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250114_final_ff105c820ec5.csv",
+    "sha256": "ff105c820ec5a6639f71a21b9950f8aaead1e2706ba4cb2fceb751b5a1d57284",
+    "bytes": 1244304
+  },
+  {
+    "name": "MISO_20250115_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250115_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:12.988171+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250115_final_4fbebab4f88c.csv",
+    "sha256": "4fbebab4f88c69d15753ea53f1917a6cb738890eff1fcd9ec9262b03607607bb",
+    "bytes": 1225048
+  },
+  {
+    "name": "MISO_20250116_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250116_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:16.201554+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250116_final_4410bd7035c1.csv",
+    "sha256": "4410bd7035c1b336c37bb49fde898e08fc65ef79b5f685e273675842b4931bfe",
+    "bytes": 1219838
+  },
+  {
+    "name": "MISO_20250117_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250117_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:16.281973+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250117_final_7e7c8e9c6bcb.csv",
+    "sha256": "7e7c8e9c6bcba14e85f06443c1707769deae18ae22cdca35816214710b81f0e4",
+    "bytes": 1220726
+  },
+  {
+    "name": "MISO_20250118_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250118_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:16.309061+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250118_final_c3cd37213aa3.csv",
+    "sha256": "c3cd37213aa3431234b821f71c409abbf154bf3522924f321f86ecf2640ba41b",
+    "bytes": 1226356
+  },
+  {
+    "name": "MISO_20250119_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250119_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:16.317006+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250119_final_22abad14e9a9.csv",
+    "sha256": "22abad14e9a90f840c89939947303eb4167b40fd3ec77964b80cc7974ca6316e",
+    "bytes": 1222889
+  },
+  {
+    "name": "MISO_20250120_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250120_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:16.368117+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250120_final_8b03869e56b5.csv",
+    "sha256": "8b03869e56b59f360b2e5bef81c53e936f98bafdb96bc8c322621d7968937619",
+    "bytes": 1256416
+  },
+  {
+    "name": "MISO_20250121_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250121_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:19.784026+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250121_final_0eaf954786f1.csv",
+    "sha256": "0eaf954786f1a97719f4cc385478097763fefaa1991475266a8f20c4ca8e767a",
+    "bytes": 1309016
+  },
+  {
+    "name": "MISO_20250122_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250122_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:19.804120+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250122_final_f3d8447dcd7b.csv",
+    "sha256": "f3d8447dcd7b87fbb83d8ba9e740c72be6254ab43f8400dc86a3908f8ab5f53d",
+    "bytes": 1270833
+  },
+  {
+    "name": "MISO_20250123_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250123_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:19.832523+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250123_final_981546a2ca12.csv",
+    "sha256": "981546a2ca124fb21e793d37d05cab15503b3a7b7abd6f62296d45bf5fda2ce1",
+    "bytes": 1231007
+  },
+  {
+    "name": "MISO_20250124_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250124_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:19.864467+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250124_final_4ddefedffa52.csv",
+    "sha256": "4ddefedffa52c68dc3caf8c53e8a332d5cdf5916e4cceb386ad454adfc699604",
+    "bytes": 1224400
+  },
+  {
+    "name": "MISO_20250125_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250125_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:19.872799+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250125_final_27174dba535c.csv",
+    "sha256": "27174dba535c6a1c5d3d805b112ccec2904d697e78b590a078ecc06642a102c4",
+    "bytes": 1214510
+  },
+  {
+    "name": "MISO_20250126_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250126_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:27.083510+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250126_final_de13edf7aef9.csv",
+    "sha256": "de13edf7aef93893ead84699b69ed209a6929fa28733c5adcf3023e886cf730f",
+    "bytes": 1193105
+  },
+  {
+    "name": "MISO_20250127_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250127_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:27.219762+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250127_final_e68583386ab5.csv",
+    "sha256": "e68583386ab574d7948c1c2b2ab5f3e04de2d5ee472d3ffbd26ab41e18502a4d",
+    "bytes": 1210537
+  },
+  {
+    "name": "MISO_20250128_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250128_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:27.325100+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250128_final_9e9389feda71.csv",
+    "sha256": "9e9389feda714f93d347dccad7d9a5e18edf35b299ab243740de123cd6be1b2c",
+    "bytes": 1201014
+  },
+  {
+    "name": "MISO_20250129_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250129_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:27.333157+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250129_final_83e42d6b07e1.csv",
+    "sha256": "83e42d6b07e1f9b4448fba0dd65c0ad783b415f2855aa834b8d3e65e9ecc0da6",
+    "bytes": 1209697
+  },
+  {
+    "name": "MISO_20250130_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250130_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:27.380577+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250130_final_f0a4a8b43349.csv",
+    "sha256": "f0a4a8b433498f19a80103098b1fe4b731c2bd6970c2f0756ee8bde3293bfe3e",
+    "bytes": 1199791
+  },
+  {
+    "name": "MISO_20250131_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250131_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:31.409287+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250131_final_6a4ce388267f.csv",
+    "sha256": "6a4ce388267feb8be5c8e1392d642bcb527b0101a6daddf0431fb66dd32f7df3",
+    "bytes": 1195507
+  },
+  {
+    "name": "MISO_20250201_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250201_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:31.489899+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250201_final_77a9e20fa4b0.csv",
+    "sha256": "77a9e20fa4b0b22cf953c458328f179f10ef77656f7cdc4c4fb0d0494c38e1d7",
+    "bytes": 1202219
+  },
+  {
+    "name": "MISO_20250202_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250202_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:31.492754+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250202_final_9fe82d862fb5.csv",
+    "sha256": "9fe82d862fb5c3b35ddc67eddc8b45ae719d5ea2a83546a6c082b66a2355c831",
+    "bytes": 1202866
+  },
+  {
+    "name": "MISO_20250203_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250203_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:31.522230+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250203_final_c5282d41248a.csv",
+    "sha256": "c5282d41248a9201e3ae56ecc6def7132b27d1f59d58da0e935706efa82dcb22",
+    "bytes": 1202406
+  },
+  {
+    "name": "MISO_20250204_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250204_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:31.532983+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250204_final_617ce74b6598.csv",
+    "sha256": "617ce74b6598156a3d02244fc9c5b60cad28691bf254fe73612457c6531c4d29",
+    "bytes": 1194998
+  },
+  {
+    "name": "MISO_20250205_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250205_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:36.733328+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250205_final_8f9c502329c0.csv",
+    "sha256": "8f9c502329c06b74fee3bca94035cb9501bc17be38eba5ea519ff08eed8c8227",
+    "bytes": 1204827
+  },
+  {
+    "name": "MISO_20250206_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250206_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:36.788423+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250206_final_1434d6d4586f.csv",
+    "sha256": "1434d6d4586fe9d6e29d76b566ac626e994bc40a5536c63692863cd9022ed727",
+    "bytes": 1205326
+  },
+  {
+    "name": "MISO_20250207_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250207_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:36.796301+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250207_final_b1a9e80b2e51.csv",
+    "sha256": "b1a9e80b2e514e4e43686c30ead13fd15b3b67e4731569a498f58808349e39e2",
+    "bytes": 1203104
+  },
+  {
+    "name": "MISO_20250208_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250208_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:36.828588+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250208_final_f538440ca3cf.csv",
+    "sha256": "f538440ca3cf3be8be16878796f1d8139a91759fb1fa327f901ebac8a0bd01d0",
+    "bytes": 1209020
+  },
+  {
+    "name": "MISO_20250209_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250209_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:36.828990+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250209_final_aae4cedd33a6.csv",
+    "sha256": "aae4cedd33a66636bb089eb6e0584e1112c4454133b1cfb526980944d1fe9a80",
+    "bytes": 1192243
+  },
+  {
+    "name": "MISO_20250210_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250210_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:40.172894+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250210_final_32cc34ee0b70.csv",
+    "sha256": "32cc34ee0b70be468e6748353b0334b0d138bd284f63aab7688a5ab4985f80e1",
+    "bytes": 1190326
+  },
+  {
+    "name": "MISO_20250211_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250211_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:40.235780+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250211_final_de22357d6db3.csv",
+    "sha256": "de22357d6db3777fa88df9e52e672c8db225e3609f3f21ec5468fdfd9eed1e57",
+    "bytes": 1195615
+  },
+  {
+    "name": "MISO_20250212_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250212_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:40.272766+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250212_final_6dade6dac9a2.csv",
+    "sha256": "6dade6dac9a2ae549b9866259b291fb6307d6629f86705025321f831ecf716d0",
+    "bytes": 1190624
+  },
+  {
+    "name": "MISO_20250213_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250213_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:40.281939+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250213_final_ca98f15ad192.csv",
+    "sha256": "ca98f15ad192aa32e7cdfd61aa797a2eceef067e7fb3d9d6aa0b3693c7e58fae",
+    "bytes": 1202941
+  },
+  {
+    "name": "MISO_20250214_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250214_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:40.290283+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250214_final_f9b9750c45ca.csv",
+    "sha256": "f9b9750c45ca4036f31e6e7207627338e8519cf8b510ad47b593572807004832",
+    "bytes": 1218811
+  },
+  {
+    "name": "MISO_20250215_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250215_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:43.477162+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250215_final_c47c823a1f5d.csv",
+    "sha256": "c47c823a1f5d994cfc1b3fd67968bdba62ebcbc7fb7376a7ab4ebe8892f4342d",
+    "bytes": 1205340
+  },
+  {
+    "name": "MISO_20250216_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250216_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:43.557795+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250216_final_40e8835cc6db.csv",
+    "sha256": "40e8835cc6db79e9640a72ebce301c5039c4df4c724d54175d6473439e310297",
+    "bytes": 1221122
+  },
+  {
+    "name": "MISO_20250217_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250217_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:43.597609+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250217_final_4219a441dd5e.csv",
+    "sha256": "4219a441dd5efa0ed55069f02d7e71ae580da5e40baf562005b4dbcd7e0b2881",
+    "bytes": 1201730
+  },
+  {
+    "name": "MISO_20250218_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250218_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:43.611793+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250218_final_aa1be0457b7e.csv",
+    "sha256": "aa1be0457b7ec6bb3ddad7269ad3fc0f987dfaa7c6898d93854ee609a2b308f3",
+    "bytes": 1194100
+  },
+  {
+    "name": "MISO_20250219_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250219_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:43.620428+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250219_final_f4da5e0a5b1a.csv",
+    "sha256": "f4da5e0a5b1a016a8ba91d3a58651a4d7fc963593028f9a47170e132fa344bbd",
+    "bytes": 1227327
+  },
+  {
+    "name": "MISO_20250220_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250220_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:46.650656+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250220_final_5898d0af4856.csv",
+    "sha256": "5898d0af485610e6b8cae8b36f7b32eee3b5404c7fdc44626cdeb3c549420a46",
+    "bytes": 1237018
+  },
+  {
+    "name": "MISO_20250221_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250221_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:46.653146+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250221_final_d398285f61a2.csv",
+    "sha256": "d398285f61a2701533b03e74ab3483c719807345cc253111e94a21b16d82c546",
+    "bytes": 1227579
+  },
+  {
+    "name": "MISO_20250222_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250222_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:46.668333+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250222_final_c71be2d506b1.csv",
+    "sha256": "c71be2d506b1e083851b23d0ef6be95ed9cd919e05a80a933ffdc23be5d1a22f",
+    "bytes": 1208088
+  },
+  {
+    "name": "MISO_20250223_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250223_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:46.696396+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250223_final_e4c1569d877c.csv",
+    "sha256": "e4c1569d877cf11df400775143e5934dd7c2ddeb55b5abd7734ed9b2ce39438c",
+    "bytes": 1199605
+  },
+  {
+    "name": "MISO_20250224_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250224_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:46.696901+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250224_final_8a04489c1269.csv",
+    "sha256": "8a04489c12697bae64f50e602f7fa8ea5d55dfa3af16bee2273eab36b2f630fa",
+    "bytes": 1224690
+  },
+  {
+    "name": "MISO_20250225_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250225_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:49.737493+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250225_final_0c2ad7034447.csv",
+    "sha256": "0c2ad7034447f47116aa6fc6b8883b303da3a51b84fe1ccc32ddf12f050c8358",
+    "bytes": 1209452
+  },
+  {
+    "name": "MISO_20250226_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250226_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:49.801043+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250226_final_249e4e01d6c2.csv",
+    "sha256": "249e4e01d6c22497187397b1c9cc8725b398e298d37ccc5b340fd138d6bcc7fa",
+    "bytes": 1207164
+  },
+  {
+    "name": "MISO_20250227_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250227_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:49.840079+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250227_final_e72412c814ef.csv",
+    "sha256": "e72412c814ef753f8efd6588a4563bb5d04d6dccd382f1c05c4c3cea8d6a1a8d",
+    "bytes": 1207122
+  },
+  {
+    "name": "MISO_20250228_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250228_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:49.848589+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250228_final_136e8064ab38.csv",
+    "sha256": "136e8064ab38071355b09b64b158a266cd4ee66774dd30621eaf5ae46212aaf8",
+    "bytes": 1216564
+  },
+  {
+    "name": "MISO_20250301_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250301_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:49.849179+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250301_final_0de6444e5d79.csv",
+    "sha256": "0de6444e5d79ec4e55311fba91f5c8047e50480bb1b14b6726397156a30dedfe",
+    "bytes": 1216396
+  },
+  {
+    "name": "MISO_20250302_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250302_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:52.971245+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250302_final_4459916f31e3.csv",
+    "sha256": "4459916f31e33cfaca92cdd0d1a451e613120a8cd642afd14fa023eb72cd3c3c",
+    "bytes": 1234414
+  },
+  {
+    "name": "MISO_20250303_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250303_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:52.976370+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250303_final_d52bb0d28e7e.csv",
+    "sha256": "d52bb0d28e7ea6a545d8c6cea3baee0bf5b254af3cd882ca464a8f3e0a67be68",
+    "bytes": 1245229
+  },
+  {
+    "name": "MISO_20250304_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250304_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:52.995900+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250304_final_1033819a77b6.csv",
+    "sha256": "1033819a77b6b80061c4855dd5bce15fd52ce65e2dce3ef1fd478177d1b5e9ce",
+    "bytes": 1224603
+  },
+  {
+    "name": "MISO_20250305_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250305_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:53.012152+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250305_final_3bf222630e71.csv",
+    "sha256": "3bf222630e717424cd9b332b44ac687ba7ea890c7d32943f6c3c60ff5cb25413",
+    "bytes": 1230973
+  },
+  {
+    "name": "MISO_20250306_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250306_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:53.040085+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250306_final_a2a8e24deecd.csv",
+    "sha256": "a2a8e24deecd699fd7df8c41d71233b07ec478f6402658291b757cbed4f3635e",
+    "bytes": 1221605
+  },
+  {
+    "name": "MISO_20250307_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250307_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:56.064082+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250307_final_6b28793113a4.csv",
+    "sha256": "6b28793113a4c63e221014391d5fe0d2301f1f4c01997739193be946e8e64702",
+    "bytes": 1232486
+  },
+  {
+    "name": "MISO_20250308_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250308_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:56.115934+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250308_final_077bf99054f9.csv",
+    "sha256": "077bf99054f94056f350b95d75e5923f1d61f900d185e6e72bcf03219cb90e3b",
+    "bytes": 1205656
+  },
+  {
+    "name": "MISO_20250309_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250309_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:56.122244+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250309_final_6fcf9efeafec.csv",
+    "sha256": "6fcf9efeafecc760a759010fe6bb84ff39547411635eb3f5c76c72ef8bb25ebf",
+    "bytes": 1211479
+  },
+  {
+    "name": "MISO_20250310_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250310_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:56.124894+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250310_final_09c4c34b40f3.csv",
+    "sha256": "09c4c34b40f35649586ac85654a0a4055dd52ed368e0fd6c5c6affa2c62bb4f0",
+    "bytes": 1227444
+  },
+  {
+    "name": "MISO_20250311_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250311_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:16:56.133029+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250311_final_6d08e5ea4e99.csv",
+    "sha256": "6d08e5ea4e9951dc3789e810ecf467d273cb32f417726f46c5430a47fd7ac1f1",
+    "bytes": 1220780
+  },
+  {
+    "name": "MISO_20250312_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250312_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:00.096171+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250312_final_d504c16b3c88.csv",
+    "sha256": "d504c16b3c88c1163bac0265421a06a2b0da5e7b8a13533ffea11c0224531a63",
+    "bytes": 1216896
+  },
+  {
+    "name": "MISO_20250313_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250313_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:00.173576+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250313_final_4407b8aba0f3.csv",
+    "sha256": "4407b8aba0f3aa9bd1ab59c438a1b81e567d590c8edb0916604d8f6a48111bd8",
+    "bytes": 1231293
+  },
+  {
+    "name": "MISO_20250314_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250314_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:00.204368+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250314_final_d7ae9bff8dc8.csv",
+    "sha256": "d7ae9bff8dc8acb7dde6ec7eb907f27ea25b5d7b7925b3405c43a4b25f33d330",
+    "bytes": 1246806
+  },
+  {
+    "name": "MISO_20250315_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250315_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:00.235983+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250315_final_396b857f3036.csv",
+    "sha256": "396b857f30364c92d677bbf70f02470fcb6dd6776d8d97b246eb4a52da768e6f",
+    "bytes": 1236360
+  },
+  {
+    "name": "MISO_20250316_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250316_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:00.255883+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250316_final_ef3eb31c98e4.csv",
+    "sha256": "ef3eb31c98e424325520c3ae857bbaa104a3db3b848f5aabca57a971edf54bae",
+    "bytes": 1216093
+  },
+  {
+    "name": "MISO_20250317_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250317_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:04.137173+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250317_final_9fc5a89f242d.csv",
+    "sha256": "9fc5a89f242d69bbc54c0a22d4bc3df6e6bffa7521fe009128ab1ac076773395",
+    "bytes": 1240106
+  },
+  {
+    "name": "MISO_20250318_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250318_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:04.144858+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250318_final_fc460788be8a.csv",
+    "sha256": "fc460788be8acbeb78be40fdabbbacb392d319abf5a8fe86fb4adef2128c7c83",
+    "bytes": 1221347
+  },
+  {
+    "name": "MISO_20250319_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250319_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:04.407921+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250319_final_8435ba2d6e91.csv",
+    "sha256": "8435ba2d6e91929056f16bb882e9bfb44da63b9b32e53cebf8b75244c9f532bd",
+    "bytes": 1228395
+  },
+  {
+    "name": "MISO_20250320_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250320_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:04.444554+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250320_final_6bde6dbccb94.csv",
+    "sha256": "6bde6dbccb94200b086d51ddcbe16da360511c8197f031b35a22cc33f1a1c2a0",
+    "bytes": 1230383
+  },
+  {
+    "name": "MISO_20250321_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250321_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:04.452047+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250321_final_e9702bea1c7c.csv",
+    "sha256": "e9702bea1c7c2aeb16808656ef511aa30ac6f4e45841feb22c0d08c98d7571a7",
+    "bytes": 1238964
+  },
+  {
+    "name": "MISO_20250322_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250322_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:07.820891+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250322_final_2ac01f917ea9.csv",
+    "sha256": "2ac01f917ea994f937cc35d1c07cc472ab43cbbd77b10641c4e4eeec93f61836",
+    "bytes": 1225915
+  },
+  {
+    "name": "MISO_20250323_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250323_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:07.838274+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250323_final_ac466ee84d09.csv",
+    "sha256": "ac466ee84d09160cd77c0acc44de0d2286f4c9fd41b1dfd60e4deb224b658523",
+    "bytes": 1231720
+  },
+  {
+    "name": "MISO_20250324_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250324_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:07.866612+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250324_final_cf0ba8029fb4.csv",
+    "sha256": "cf0ba8029fb4d68679f4aa2ad782ec6e071ca3997645cd61e0026bceb70b065f",
+    "bytes": 1223773
+  },
+  {
+    "name": "MISO_20250325_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250325_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:07.880001+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250325_final_57038e669315.csv",
+    "sha256": "57038e669315ceadf58ccb4965914074d76036d40bd9638f56a84fc7e5c1cb22",
+    "bytes": 1224025
+  },
+  {
+    "name": "MISO_20250326_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250326_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:07.927928+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250326_final_221c8f111ba3.csv",
+    "sha256": "221c8f111ba3866f0f96a355092ed2f2a7629ca7b789d3c89f1522955f80cfd5",
+    "bytes": 1228888
+  },
+  {
+    "name": "MISO_20250327_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250327_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:10.942005+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250327_final_6552a95068fa.csv",
+    "sha256": "6552a95068fa86048032b3e91876d969e8ed9393f3fb330337333a163f191fe1",
+    "bytes": 1232547
+  },
+  {
+    "name": "MISO_20250328_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250328_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:10.997352+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250328_final_8f3422ab1512.csv",
+    "sha256": "8f3422ab1512272427ec0e62d9810940e0da79cc23c00515d126be1e3d772984",
+    "bytes": 1236390
+  },
+  {
+    "name": "MISO_20250329_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250329_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:11.004175+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250329_final_4ea5f71b0647.csv",
+    "sha256": "4ea5f71b06471a196e04e5a671a20afcceb5efbd3f56ed4df33c014e41a915d8",
+    "bytes": 1221576
+  },
+  {
+    "name": "MISO_20250330_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250330_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:11.036469+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250330_final_983a3b2d7d6a.csv",
+    "sha256": "983a3b2d7d6acfd379bff7c661db58ac89a24a3ca809461b43bcc1f9a14607b3",
+    "bytes": 1226058
+  },
+  {
+    "name": "MISO_20250331_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250331_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:17:11.080545+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_20250331_final_3a8db817f196.csv",
+    "sha256": "3a8db817f196b65d8e7892e8f91eaea218e4a495b4b78ada32320d673bc9d542",
+    "bytes": 1213857
+  }
+]

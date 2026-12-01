@@ -1,0 +1,11 @@
+query_name,lat,lon,basin,window,storm_count,exceedance_C3,speed_mean_kt,speed_q25_kt,speed_q75_kt,heading_mean_deg,arc50_start_deg,arc50_width_deg
+New Orleans offshore,27.5,-90.5,atlantic,since_1966,8,0.125,9.92,6.27,12.64,6.5,350.0,60.8
+New Orleans (all),27.5,-90.5,atlantic,since_1851,35,0.2,9.27,6.19,12.03,339.8,325.1,68.3
+Miami / S. Florida,25.5,-80.5,atlantic,since_1944,17,0.2353,8.46,2.19,12.83,336.2,343.2,77.8
+Outer Banks NC,35.5,-75.5,atlantic,since_1966,17,0.0588,13.23,8.64,17.22,42.7,39.1,11.5
+Cabo San Lucas (Baja),22.5,-109.5,pacific,since_1966,25,0.04,9.47,6.28,11.61,341.8,324.8,35.2
+Acapulco (Otis region),16.5,-99.5,pacific,since_1966,13,0.0769,9.74,6.94,11.68,325.6,294.2,33.0
+Acapulco (1851 start),16.5,-99.5,pacific,since_1851,16,0.0625,9.92,7.26,12.15,322.3,295.4,28.9
+Acapulco (1944 start),16.5,-99.5,pacific,since_1944,16,0.0625,9.92,7.26,12.15,322.3,295.4,28.9
+Central Pacific Hawaii,19.5,-155.5,pacific,since_1966,4,0.0,13.18,9.49,17.03,279.7,272.6,4.0
+Mid-Atlantic Empty Cell,65.5,-35.5,atlantic,since_1966,0,null,null,null,null,null,null,null

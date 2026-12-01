@@ -1,0 +1,770 @@
+[
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2013_Jan-Mar_RT_LMPs.zip",
+    "name": "2013_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:33.096826+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2013-Jan-Mar_RT_LMPs.zip",
+    "name": "2013-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:36.249949+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2013_Apr-Jun_RT_LMPs.zip",
+    "name": "2013_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:33.097928+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2013-Apr-Jun_RT_LMPs.zip",
+    "name": "2013-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:36.436950+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2013_Jul-Sep_RT_LMPs.zip",
+    "name": "2013_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:33.097263+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2013-Jul-Sep_RT_LMPs.zip",
+    "name": "2013-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:36.253968+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2013_Oct-Dec_RT_LMPs.zip",
+    "name": "2013_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:33.097548+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2013-Oct-Dec_RT_LMPs.zip",
+    "name": "2013-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:36.436421+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2014_Jan-Mar_RT_LMPs.zip",
+    "name": "2014_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:33.085777+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2014-Jan-Mar_RT_LMPs.zip",
+    "name": "2014-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:36.439421+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2014_Apr-Jun_RT_LMPs.zip",
+    "name": "2014_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:39.916987+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2014-Apr-Jun_RT_LMPs.zip",
+    "name": "2014-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:42.959051+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2014_Jul-Sep_RT_LMPs.zip",
+    "name": "2014_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:39.844906+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2014-Jul-Sep_RT_LMPs.zip",
+    "name": "2014-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:42.993402+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2014_Oct-Dec_RT_LMPs.zip",
+    "name": "2014_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:39.896988+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2014-Oct-Dec_RT_LMPs.zip",
+    "name": "2014-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:42.950746+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2015_Jan-Mar_RT_LMPs.zip",
+    "name": "2015_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:39.889572+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2015-Jan-Mar_RT_LMPs.zip",
+    "name": "2015-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:43.237179+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2015_Apr-Jun_RT_LMPs.zip",
+    "name": "2015_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:39.898464+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2015-Apr-Jun_RT_LMPs.zip",
+    "name": "2015-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:42.988131+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2015_Jul-Sep_RT_LMPs.zip",
+    "name": "2015_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:47.812397+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2015-Jul-Sep_RT_LMPs.zip",
+    "name": "2015-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:50.626023+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2015_Oct-Dec_RT_LMPs.zip",
+    "name": "2015_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:47.814636+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2015-Oct-Dec_RT_LMPs.zip",
+    "name": "2015-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:50.627524+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2016_Jan-Mar_RT_LMPs.zip",
+    "name": "2016_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:47.816295+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2016-Jan-Mar_RT_LMPs.zip",
+    "name": "2016-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:50.666271+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2016_Apr-Jun_RT_LMPs.zip",
+    "name": "2016_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:47.767577+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2016-Apr-Jun_RT_LMPs.zip",
+    "name": "2016-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:50.665646+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2016_Jul-Sep_RT_LMPs.zip",
+    "name": "2016_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:47.811687+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2016-Jul-Sep_RT_LMPs.zip",
+    "name": "2016-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:50.670265+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2016_Oct-Dec_RT_LMPs.zip",
+    "name": "2016_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:53.959778+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2016-Oct-Dec_RT_LMPs.zip",
+    "name": "2016-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:57.972592+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2017_Jan-Mar_RT_LMPs.zip",
+    "name": "2017_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:53.986298+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2017-Jan-Mar_RT_LMPs.zip",
+    "name": "2017-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:57.991540+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2017_Apr-Jun_RT_LMPs.zip",
+    "name": "2017_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:53.967072+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2017-Apr-Jun_RT_LMPs.zip",
+    "name": "2017-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:57.968434+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2017_Jul-Sep_RT_LMPs.zip",
+    "name": "2017_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:53.915556+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2017-Jul-Sep_RT_LMPs.zip",
+    "name": "2017-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:57.925405+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2017_Oct-Dec_RT_LMPs.zip",
+    "name": "2017_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:53.921553+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2017-Oct-Dec_RT_LMPs.zip",
+    "name": "2017-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:12:57.995049+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2018_Jan-Mar_RT_LMPs.zip",
+    "name": "2018_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:00.850260+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2018-Jan-Mar_RT_LMPs.zip",
+    "name": "2018-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:04.422123+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2018_Apr-Jun_RT_LMPs.zip",
+    "name": "2018_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:00.828188+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2018-Apr-Jun_RT_LMPs.zip",
+    "name": "2018-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:04.425286+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2018_Jul-Sep_RT_LMPs.zip",
+    "name": "2018_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:00.830797+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2018-Jul-Sep_RT_LMPs.zip",
+    "name": "2018-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:04.421045+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2018_Oct-Dec_RT_LMPs.zip",
+    "name": "2018_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:00.777188+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2018-Oct-Dec_RT_LMPs.zip",
+    "name": "2018-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:04.416884+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2019_Jan-Mar_RT_LMPs.zip",
+    "name": "2019_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:00.825571+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2019-Jan-Mar_RT_LMPs.zip",
+    "name": "2019-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:04.418981+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2019_Apr-Jun_RT_LMPs.zip",
+    "name": "2019_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:07.943090+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2019-Apr-Jun_RT_LMPs.zip",
+    "name": "2019-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:10.832102+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2019_Jul-Sep_RT_LMPs.zip",
+    "name": "2019_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:07.900352+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2019-Jul-Sep_RT_LMPs.zip",
+    "name": "2019-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:10.882395+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2019_Oct-Dec_RT_LMPs.zip",
+    "name": "2019_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:07.895371+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2019-Oct-Dec_RT_LMPs.zip",
+    "name": "2019-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:10.877577+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2020_Jan-Mar_RT_LMPs.zip",
+    "name": "2020_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:07.942655+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2020-Jan-Mar_RT_LMPs.zip",
+    "name": "2020-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:10.880030+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2020_Apr-Jun_RT_LMPs.zip",
+    "name": "2020_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:07.937588+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2020-Apr-Jun_RT_LMPs.zip",
+    "name": "2020-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:10.902252+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2020_Jul-Sep_RT_LMPs.zip",
+    "name": "2020_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:14.414603+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2020-Jul-Sep_RT_LMPs.zip",
+    "name": "2020-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:17.553002+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2020_Oct-Dec_RT_LMPs.zip",
+    "name": "2020_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:14.417291+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2020-Oct-Dec_RT_LMPs.zip",
+    "name": "2020-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:17.547817+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2021_Jan-Mar_RT_LMPs.zip",
+    "name": "2021_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:14.415417+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2021-Jan-Mar_RT_LMPs.zip",
+    "name": "2021-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:17.551034+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2021_Apr-Jun_RT_LMPs.zip",
+    "name": "2021_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:14.418973+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2021-Apr-Jun_RT_LMPs.zip",
+    "name": "2021-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:17.551814+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2021_Jul-Sep_RT_LMPs.zip",
+    "name": "2021_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:14.419724+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2021-Jul-Sep_RT_LMPs.zip",
+    "name": "2021-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:17.516381+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2021_Oct-Dec_RT_LMPs.zip",
+    "name": "2021_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:21.021842+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2021-Oct-Dec_RT_LMPs.zip",
+    "name": "2021-Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:24.182426+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2022_Jan-Mar_RT_LMPs.zip",
+    "name": "2022_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:21.032710+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2022-Jan-Mar_RT_LMPs.zip",
+    "name": "2022-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:24.111240+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2022_Apr-Jun_RT_LMPs.zip",
+    "name": "2022_Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:20.980340+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2022-Apr-Jun_RT_LMPs.zip",
+    "name": "2022-Apr-Jun_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:24.160244+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2022_Jul-Sep_RT_LMPs.zip",
+    "name": "2022_Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:21.016766+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2022-Jul-Sep_RT_LMPs.zip",
+    "name": "2022-Jul-Sep_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:24.157195+00:00"
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2022_Oct-Dec_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2022_Oct-Dec_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:21.020269+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2022_Oct-Dec_RT_LMPs_7b796997cc9a.zip",
+    "sha256": "7b796997cc9a633614950c9c3826fb77c7d33794a4c27864760f947c68a6ca6a",
+    "bytes": 22300545
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2023_Jan-Mar_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2023_Jan-Mar_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:28.061499+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2023_Jan-Mar_RT_LMPs_88cdcdc94451.zip",
+    "sha256": "88cdcdc94451719ab58127210d3362d485b2fb440bf7a4d719361f61155023ce",
+    "bytes": 23094938
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2023_Apr-Jun_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2023_Apr-Jun_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:28.060917+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2023_Apr-Jun_RT_LMPs_2fae0be16eed.zip",
+    "sha256": "2fae0be16eed1cdc4a751ebb51bc0ca7f8c07efed1fde14a2fe624998ac054b2",
+    "bytes": 19828580
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2023_Jul-Sep_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2023_Jul-Sep_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:28.059263+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2023_Jul-Sep_RT_LMPs_1a4b255d7a01.zip",
+    "sha256": "1a4b255d7a018f34de00e9aebbe886095092cc2ea38918e0a9894e2f358a7405",
+    "bytes": 19018394
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2023_Oct-Dec_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2023_Oct-Dec_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:28.012407+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2023_Oct-Dec_RT_LMPs_784f4bb1a770.zip",
+    "sha256": "784f4bb1a770ccdee542757b487c11361f95760efcc007cc8679aab8d0fe7aa3",
+    "bytes": 25625137
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2024_Jan-Mar_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2024_Jan-Mar_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:28.055174+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2024_Jan-Mar_RT_LMPs_ac41cb4ef552.zip",
+    "sha256": "ac41cb4ef5520cf8197b08ea2932649a114366dfe6eb21afebca8d27c8996f34",
+    "bytes": 24936714
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2024_Apr-Jun_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2024_Apr-Jun_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:36.872619+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2024_Apr-Jun_RT_LMPs_999b83fd8efc.zip",
+    "sha256": "999b83fd8efc72cd64944356327ba236ec466a4592c35dc491a478bd9dd601a7",
+    "bytes": 26304464
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2024_Jul-Sep_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2024_Jul-Sep_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:36.866212+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2024_Jul-Sep_RT_LMPs_3a6c766147db.zip",
+    "sha256": "3a6c766147dbeccbb245adfcbee0e7ddba950d9bd5e3c713a9562ff7b6115ad6",
+    "bytes": 25629379
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2024_Oct-Dec_RT_LMPs.zip",
+    "name": "2024_Oct-Dec_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:36.871129+00:00"
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2024-Oct-Dec_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2024-Oct-Dec_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:39.884806+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2024-Oct-Dec_RT_LMPs_affa42f5651f.zip",
+    "sha256": "affa42f5651f83bbef7e26267ec3142f3ca55c3c9c9efa277949f9f01624c0bb",
+    "bytes": 26374364
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2025_Jan-Mar_RT_LMPs.zip",
+    "name": "2025_Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:36.865147+00:00"
+  },
+  {
+    "url": "https://docs.misoenergy.org/marketreports/2025-Jan-Mar_RT_LMPs.zip",
+    "name": "2025-Jan-Mar_RT_LMPs.zip",
+    "sector": "energy",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "utc": "2026-11-17T10:13:39.885335+00:00"
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2025_Apr-Jun_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2025_Apr-Jun_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:36.829672+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2025_Apr-Jun_RT_LMPs_6fd5cd6e0889.zip",
+    "sha256": "6fd5cd6e088970bc95aac89665b18a165fcb7223ba8bb022ea0cef7fe32268ef",
+    "bytes": 27223002
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2025_Jul-Sep_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2025_Jul-Sep_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:44.161917+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2025_Jul-Sep_RT_LMPs_ab1db025d1f1.zip",
+    "sha256": "ab1db025d1f1040a358cda07ad369684763c1708a78fcc3ff918c87c5fd5e70f",
+    "bytes": 27401427
+  },
+  {
+    "sector": "energy",
+    "name": "MISO_2025_Oct-Dec_RT_LMPs.zip",
+    "url": "https://docs.misoenergy.org/marketreports/2025_Oct-Dec_RT_LMPs.zip",
+    "utc": "2026-11-17T10:13:51.826922+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/MISO_2025_Oct-Dec_RT_LMPs_714e5dff7afc.zip",
+    "sha256": "714e5dff7afc9887589997ee76841f5d7f50d33b956645ccc74cb01ca293d26d",
+    "bytes": 29246374
+  }
+]

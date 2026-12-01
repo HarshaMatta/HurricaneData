@@ -1,0 +1,120 @@
+file,member,hub,first_trade,last_trade,rows,usable_weighted_average,missing_date_or_price,duplicate_trade_delivery_window,weekday_dates_without_trades_including_holidays
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,ERCOT North 345KV Peak,2014-04-14,2014-12-31,177,177,0,1,12
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,Indiana Hub RT Peak,2014-04-14,2014-12-31,167,167,0,1,23
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,Indiana Rt Peak,2014-01-02,2014-04-11,70,70,0,0,3
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,Mid C Peak,2014-04-14,2014-12-31,179,179,0,1,11
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,Mid Columbia Peak,2014-01-02,2014-04-11,70,70,0,0,2
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,NP 15 EZ Gen DA LMP Peak,2014-01-03,2014-04-10,59,59,0,0,11
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,NP15 EZ Gen DA LMP Peak,2014-04-14,2014-12-29,115,115,0,1,72
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,Nepool MH DA LMP Peak,2014-04-14,2014-12-31,167,167,0,1,23
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,Nepool MH Da LMP Peak,2014-01-02,2014-04-11,67,67,0,0,5
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,PJM WH Real Time Peak,2014-04-14,2014-12-31,180,180,0,1,10
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,PJM-Wh Real Time Peak,2014-01-02,2014-04-11,72,72,0,0,0
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,Palo Verde,2014-01-02,2014-04-11,70,70,0,0,2
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,Palo Verde Peak,2014-04-14,2014-12-31,179,179,0,1,11
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,SP-15 Gen DA LMP Peak,2014-01-02,2014-04-11,71,71,0,1,2
+data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls,,SP15 EZ Gen DA LMP Peak,2014-04-14,2014-12-30,173,173,0,1,17
+data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls,,ERCOT North 345KV Peak,2015-01-02,2016-01-05,224,224,0,1,40
+data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls,,Indiana Hub RT Peak,2015-01-02,2016-01-05,189,189,0,1,75
+data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls,,Mid C Peak,2015-01-02,2016-01-05,252,252,0,1,12
+data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls,,NP15 EZ Gen DA LMP Peak,2015-01-05,2015-12-29,145,145,0,0,112
+data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls,,Nepool MH DA LMP Peak,2015-01-05,2016-01-05,241,241,0,1,22
+data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls,,PJM WH Real Time Peak,2015-01-02,2016-01-05,257,257,0,1,7
+data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls,,Palo Verde Peak,2015-01-02,2016-01-05,252,252,0,1,12
+data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls,,SP15 EZ Gen DA LMP Peak,2015-01-02,2016-01-05,248,248,0,1,16
+data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls,,ERCOT North 345KV Peak,2015-12-31,2017-01-03,214,214,0,0,52
+data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls,,Indiana Hub RT Peak,2015-12-31,2017-01-03,166,166,0,0,100
+data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls,,Mid C Peak,2015-12-30,2017-01-03,251,251,0,0,16
+data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls,,NP15 EZ Gen DA LMP Peak,2016-01-11,2017-01-03,127,127,0,0,131
+data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls,,Nepool MH DA LMP Peak,2015-12-31,2017-01-03,246,246,0,0,20
+data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls,,PJM WH Real Time Peak,2015-12-31,2017-01-03,256,256,0,0,10
+data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls,,Palo Verde Peak,2015-12-30,2017-01-03,251,251,0,0,16
+data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls,,SP15 EZ Gen DA LMP Peak,2015-12-30,2017-01-03,248,248,0,0,19
+data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx,,ERCOT North 345KV Peak,2017-01-03,2017-12-14,84,84,0,0,164
+data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx,,Indiana Hub RT Peak,2017-01-03,2017-12-29,137,137,0,0,122
+data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx,,Mid C Peak,2017-01-03,2017-12-29,248,248,0,0,11
+data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx,,NP15 EZ Gen DA LMP Peak,2017-01-03,2017-12-19,93,93,0,0,158
+data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx,,Nepool MH DA LMP Peak,2017-01-03,2017-12-29,233,233,0,0,26
+data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx,,PJM WH Real Time Peak,2017-01-03,2017-12-29,252,252,0,0,7
+data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx,,Palo Verde Peak,2017-01-03,2017-12-29,248,248,0,0,11
+data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx,,SP15 EZ Gen DA LMP Peak,2017-01-03,2017-12-26,240,240,0,0,16
+data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx,,ERCOT North 345KV Peak,2018-01-04,2018-06-07,46,46,0,0,65
+data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx,,Indiana Hub RT Peak,2018-01-03,2018-11-28,64,64,0,0,172
+data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx,,Mid C Peak,2018-01-03,2018-12-31,247,247,0,0,12
+data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx,,NP15 EZ Gen DA LMP Peak,2018-01-05,2018-12-11,45,45,0,0,198
+data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx,,Nepool MH DA LMP Peak,2018-01-03,2018-12-27,228,228,0,0,29
+data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx,,PJM WH Real Time Peak,2018-01-03,2018-12-31,252,252,0,0,7
+data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx,,Palo Verde Peak,2018-01-03,2018-12-31,247,247,0,0,14
+data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx,,SP15 EZ Gen DA LMP Peak,2018-01-03,2018-12-31,230,230,0,0,31
+data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx,,ERCOT North 345KV Peak,2019-01-22,2019-11-07,7,7,0,0,201
+data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx,,Indiana Hub RT Peak,2019-01-03,2019-12-17,28,28,0,0,221
+data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx,,Mid C Peak,2019-01-02,2019-12-31,248,248,0,0,12
+data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx,,NP15 EZ Gen DA LMP Peak,2019-01-07,2019-12-23,37,37,0,0,214
+data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx,,Nepool MH DA LMP Peak,2019-01-02,2019-12-31,235,235,0,0,25
+data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx,,PJM WH Real Time Peak,2019-01-02,2019-12-31,250,250,0,0,10
+data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx,,Palo Verde Peak,2019-01-02,2019-12-31,248,248,0,0,12
+data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx,,SP15 EZ Gen DA LMP Peak,2019-01-02,2019-12-31,247,247,0,0,13
+data/raw/commodity_prices/energy/ICEelectric_2020_f63904dadcdb.xlsx,,Indiana Hub RT Peak,2020-01-17,2020-12-15,31,31,0,0,207
+data/raw/commodity_prices/energy/ICEelectric_2020_f63904dadcdb.xlsx,,Mid C Peak,2019-12-31,2020-12-29,249,249,0,0,12
+data/raw/commodity_prices/energy/ICEelectric_2020_f63904dadcdb.xlsx,,NP15 EZ Gen DA LMP Peak,2020-01-27,2020-12-14,38,38,0,0,193
+data/raw/commodity_prices/energy/ICEelectric_2020_f63904dadcdb.xlsx,,Nepool MH DA LMP Peak,2019-12-31,2020-12-29,225,225,0,0,36
+data/raw/commodity_prices/energy/ICEelectric_2020_f63904dadcdb.xlsx,,PJM WH Real Time Peak,2019-12-31,2020-12-29,246,246,0,0,15
+data/raw/commodity_prices/energy/ICEelectric_2020_f63904dadcdb.xlsx,,Palo Verde Peak,2019-12-31,2020-12-29,249,249,0,0,12
+data/raw/commodity_prices/energy/ICEelectric_2020_f63904dadcdb.xlsx,,SP15 EZ Gen DA LMP Peak,2019-12-31,2020-12-29,229,229,0,0,32
+data/raw/commodity_prices/energy/ICEelectric_2021_04cd402c04df.xlsx,,Indiana Hub RT Peak,2021-01-07,2021-11-10,52,52,0,0,168
+data/raw/commodity_prices/energy/ICEelectric_2021_04cd402c04df.xlsx,,Mid C Peak,2020-12-30,2021-12-28,249,249,0,0,11
+data/raw/commodity_prices/energy/ICEelectric_2021_04cd402c04df.xlsx,,NP15 EZ Gen DA LMP Peak,2020-12-30,2021-12-15,60,60,0,0,191
+data/raw/commodity_prices/energy/ICEelectric_2021_04cd402c04df.xlsx,,Nepool MH DA LMP Peak,2020-12-30,2021-12-28,224,224,0,0,36
+data/raw/commodity_prices/energy/ICEelectric_2021_04cd402c04df.xlsx,,PJM WH Real Time Peak,2020-12-30,2021-12-28,242,242,0,0,18
+data/raw/commodity_prices/energy/ICEelectric_2021_04cd402c04df.xlsx,,Palo Verde Peak,2020-12-30,2021-12-28,249,249,0,0,11
+data/raw/commodity_prices/energy/ICEelectric_2021_04cd402c04df.xlsx,,SP15 EZ Gen DA LMP Peak,2020-12-30,2021-12-28,242,242,0,0,18
+data/raw/commodity_prices/energy/ICEelectric_2022_b8cdbd4651af.xlsx,,Indiana Hub RT Peak,2022-01-04,2022-12-23,32,32,0,0,222
+data/raw/commodity_prices/energy/ICEelectric_2022_b8cdbd4651af.xlsx,,Mid C Peak,2021-12-29,2022-12-27,237,237,0,0,23
+data/raw/commodity_prices/energy/ICEelectric_2022_b8cdbd4651af.xlsx,,NP15 EZ Gen DA LMP Peak,2022-01-03,2022-12-20,67,67,0,0,185
+data/raw/commodity_prices/energy/ICEelectric_2022_b8cdbd4651af.xlsx,,Nepool MH DA LMP Peak,2021-12-29,2022-12-27,199,199,0,0,61
+data/raw/commodity_prices/energy/ICEelectric_2022_b8cdbd4651af.xlsx,,PJM WH Real Time Peak,2021-12-29,2022-12-27,236,236,0,0,25
+data/raw/commodity_prices/energy/ICEelectric_2022_b8cdbd4651af.xlsx,,Palo Verde Peak,2021-12-29,2022-12-27,237,237,0,0,24
+data/raw/commodity_prices/energy/ICEelectric_2022_b8cdbd4651af.xlsx,,SP15 EZ Gen DA LMP Peak,2021-12-29,2022-12-27,229,229,0,0,32
+data/raw/commodity_prices/energy/ICEelectric_2023_268e79b344d0.xlsx,,Indiana Hub RT Peak,2023-03-27,2023-12-22,45,45,0,0,150
+data/raw/commodity_prices/energy/ICEelectric_2023_268e79b344d0.xlsx,,Mid C Peak,2022-12-28,2023-12-22,244,244,0,0,14
+data/raw/commodity_prices/energy/ICEelectric_2023_268e79b344d0.xlsx,,NP15 EZ Gen DA LMP Peak,2022-12-28,2023-12-22,99,99,0,0,159
+data/raw/commodity_prices/energy/ICEelectric_2023_268e79b344d0.xlsx,,Nepool MH DA LMP Peak,2022-12-28,2023-12-21,208,208,0,0,49
+data/raw/commodity_prices/energy/ICEelectric_2023_268e79b344d0.xlsx,,PJM WH Real Time Peak,2022-12-28,2023-12-26,249,249,0,0,11
+data/raw/commodity_prices/energy/ICEelectric_2023_268e79b344d0.xlsx,,Palo Verde Peak,2022-12-28,2023-12-22,243,243,0,0,15
+data/raw/commodity_prices/energy/ICEelectric_2023_268e79b344d0.xlsx,,SP15 EZ Gen DA LMP Peak,2022-12-28,2023-12-22,237,237,0,0,21
+data/raw/commodity_prices/energy/ICEelectric_2024_24c7106b9711.xlsx,,Indiana Hub RT Peak,2023-12-29,2024-12-19,44,44,0,0,211
+data/raw/commodity_prices/energy/ICEelectric_2024_24c7106b9711.xlsx,,Mid C Peak,2023-12-27,2024-12-23,225,225,0,0,34
+data/raw/commodity_prices/energy/ICEelectric_2024_24c7106b9711.xlsx,,NP15 EZ Gen DA LMP Peak,2024-01-02,2024-11-20,82,82,0,0,150
+data/raw/commodity_prices/energy/ICEelectric_2024_24c7106b9711.xlsx,,Nepool MH DA LMP Peak,2023-12-27,2024-12-24,199,199,0,0,61
+data/raw/commodity_prices/energy/ICEelectric_2024_24c7106b9711.xlsx,,PJM WH Real Time Peak,2023-12-27,2024-12-24,232,232,0,0,28
+data/raw/commodity_prices/energy/ICEelectric_2024_24c7106b9711.xlsx,,Palo Verde Peak,2023-12-27,2024-12-23,223,223,0,0,36
+data/raw/commodity_prices/energy/ICEelectric_2024_24c7106b9711.xlsx,,SP15 EZ Gen DA LMP Peak,2023-12-27,2024-12-23,221,221,0,0,38
+data/raw/commodity_prices/energy/ICEelectric_2025_5890d90e227d.xlsx,,Indiana Hub RT Peak,2025-01-03,2025-12-18,46,46,0,0,204
+data/raw/commodity_prices/energy/ICEelectric_2025_5890d90e227d.xlsx,,Mid C Peak,2024-12-26,2025-12-23,229,229,0,0,30
+data/raw/commodity_prices/energy/ICEelectric_2025_5890d90e227d.xlsx,,NP15 EZ Gen DA LMP Peak,2025-01-14,2025-12-17,91,91,0,0,151
+data/raw/commodity_prices/energy/ICEelectric_2025_5890d90e227d.xlsx,,Nepool MH DA LMP Peak,2024-12-26,2025-12-23,211,211,0,0,48
+data/raw/commodity_prices/energy/ICEelectric_2025_5890d90e227d.xlsx,,PJM WH Real Time Peak,2024-12-26,2025-12-23,235,235,0,0,24
+data/raw/commodity_prices/energy/ICEelectric_2025_5890d90e227d.xlsx,,Palo Verde Peak,2024-12-26,2025-12-23,229,229,0,0,30
+data/raw/commodity_prices/energy/ICEelectric_2025_5890d90e227d.xlsx,,SP15 EZ Gen DA LMP Peak,2024-12-26,2025-12-23,228,228,0,0,31
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Palo Verde Hub.xls,Palo Verde,2001-01-05,2013-12-31,3143,3143,0,22,267
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,PJM West Hub.xls,PJM West,2001-01-02,2004-12-31,1022,1022,0,0,23
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,PJM West Hub.xls,PJM Wh Real Time Peak,2005-01-03,2012-12-31,2040,2040,0,0,46
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,PJM West Hub.xls,PJM-West Real Time Peak,2013-01-02,2013-08-30,171,171,0,0,2
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,PJM West Hub.xls,PJM-Wh Real Time Peak,2013-09-03,2013-12-31,81,81,0,0,5
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,SP 15_1 Hub.xls,SP 15,2001-01-08,2008-12-02,1918,1918,0,3,149
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,SP 15_1 Hub.xls,SP-15 Peak,2009-01-02,2009-03-31,61,61,0,0,2
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,SP 15_2 Hub.xls,SP-15 Gen DA LMP Peak,2009-04-01,2013-12-31,1193,1193,0,24,72
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Indiana Hub.xls,Indiana,2006-01-04,2013-01-04,1758,1758,0,0,70
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Indiana Hub.xls,Indiana Rt Peak,2012-12-03,2013-12-31,244,244,0,2,40
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Mass Hub.xls,NEPOOL,2001-01-03,2003-02-27,519,519,0,0,43
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Mass Hub.xls,NEPOOL MH DA LMP,2003-04-03,2008-12-30,1295,1295,0,3,209
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Mass Hub.xls,NEPOOL Mass Hub,2003-03-03,2003-03-31,19,19,0,0,2
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Mass Hub.xls,Nepool MH DA LMP,2009-02-25,2012-11-30,939,939,0,4,48
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Mass Hub.xls,Nepool MH Da LMP Peak,2012-12-03,2013-12-31,261,261,0,0,21
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Mass Hub.xls,Nepool MH Da Lmp,2009-01-05,2009-02-12,7,7,0,0,22
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Mass Hub.xls,Nepool MH Da Lmp ,2009-01-02,2009-02-20,29,29,0,0,7
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,Mass Hub.xls,Nepool MH Da Lmp Peak,2009-02-23,2009-02-24,2,2,0,0,0
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,NP 15 Hub.xls,NP 15,2012-03-19,2013-01-04,154,154,0,0,56
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,NP 15 Hub.xls,NP 15 EZ Gen DA LMP Peak,2012-12-03,2013-12-23,213,213,0,0,63
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,NP 15 Hub.xls,NP15,2009-04-01,2012-03-14,643,643,0,0,128
+data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip,MID-C Hub.xls,Mid Columbia Peak,2001-01-05,2013-12-31,3112,3112,0,22,298

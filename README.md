@@ -1,68 +1,45 @@
 # Hurricane Climatology
 
-A modular, reproducible pipeline for acquiring, cleaning, standardizing, and synthesizing historical tropical cyclone datasets into unified climatology records.
+Explore historical tropical cyclone intensity and motion on a 1° × 1° grid, built from National Hurricane Center HURDAT2 tracks for the Atlantic and Northeast/North Central Pacific.
 
----
+## Start with one cell
 
-## Project Structure
+Open the [audit CSV](Storm_Data/final/climatology_audit_sample_v1.csv) and find **New Orleans offshore** (27.5°N, 90.5°W). From 1966 through 2025, eight storms had an eligible wind observation in this cell. Each storm counts once, using its strongest recorded wind inside the cell. One reached Category 3 or higher, so the historical exceedance fraction was **1/8 (12.5%)**.
 
-```text
-hurricane-climatology/
-│
-├── data/
-│   ├── raw/                    # Original downloads
-│   │   ├── hurdat2/
-│   │   ├── ibtracs/
-│   │   ├── extended_best_track/
-│   │   ├── atcf/
-│   │   ├── era5/
-│   │   ├── oisst/
-│   │   ├── rainfall/
-│   │   ├── storm_surge/
-│   │   └── damage/
-│   │
-│   ├── processed/              # Cleaned, standardized data
-│   │   ├── storms/
-│   │   ├── observations/
-│   │   └── environmental/
-│   │
-│   └── final/                  # Unified climatology datasets
-│
-├── scripts/
-│   ├── download/               # Data acquisition
-│   ├── clean/                  # Parsing and normalization
-│   └── merge/                  # Dataset integration
-│
-├── docs/
-│   └── data_sources.md         # Sources, versions, coverage
-│
-└── README.md
+## Open the map
+
+From the repository root, with Python 3.11+ and `uv`:
+
+```bash
+uv sync --locked
+uv run --locked python -m climatology.viewer
 ```
 
----
+Open the address printed in the terminal. The map starts on the Gulf example. Under **Intensity**, the Category 3 row shows **12.5%** in the **At Least** column. With the viewer running on its default port, you can open the [full cell JSON](http://127.0.0.1:8080/api/cell?lat=27.5&lon=-90.5&basin=atlantic&window=since_1966). Use the printed port if it differs.
 
-## Directory Overview
+## Rebuild the data
 
-### `data/`
-- **`data/raw/`**: Unmodified raw files downloaded from source providers (e.g., NOAA NHC, NCEI, ECMWF, CIRA). Files here are treated as immutable.
-- **`data/processed/`**: Harmonized and cleaned intermediate datasets:
-  - `storms/`: Standardized storm metadata, naming, and lifecycle classification.
-  - `observations/`: Quality-controlled track points, wind radii, pressure measurements, and surface observations.
-  - `environmental/`: Collocated environmental features (SST, shear, moisture fields).
-- **`data/final/`**: Unified climatological datasets ready for analysis, modeling, and visualization.
+If the archive, manifest, or audit CSV is missing from `Storm_Data/final/`, regenerate the outputs with:
 
-### `scripts/`
-- **`download/`**: Scripts and utilities for automated data acquisition via APIs, FTP, or HTTP downloads.
-- **`clean/`**: Parsers, validators, and normalization routines converting heterogeneous raw formats into standardized schemas.
-- **`merge/`**: Integration logic combining track observations, environmental covariates, and impact/damage metrics into master climatology datasets.
+```bash
+uv run --locked python scripts/download/download_hurdat2.py --basin all --output-dir Storm_Data/raw/hurdat2
+uv run --locked python scripts/build_climatology.py
+```
 
-### `docs/`
-- Documentation including data provenance, versions, spatial/temporal coverage, and schema specifications (see [docs/data_sources.md](docs/data_sources.md)).
+## Look up a cell in Python
 
----
+Run this from the repository root to get the Gulf cell’s full result as JSON. Change the coordinates to query another location. Use negative values for western longitudes.
 
-## Workflow
+```bash
+uv run --locked python - <<'PY'
+import json
+from dataclasses import asdict
 
-1. **Acquisition**: Run scripts in `scripts/download/` to populate `data/raw/`.
-2. **Standardization**: Run scripts in `scripts/clean/` to produce harmonized outputs in `data/processed/`.
-3. **Integration**: Execute scripts in `scripts/merge/` to generate final analytical tables in `data/final/`.
+import climatology
+
+result = climatology.lookup(
+    lat=27.5, lon=-90.5, basin="atlantic", window="since_1966"
+)
+print(json.dumps(asdict(result), indent=2))
+PY
+```

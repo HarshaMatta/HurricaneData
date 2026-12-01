@@ -1,0 +1,132 @@
+[
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2014.xls",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2014final.xls",
+    "utc": "2026-11-17T10:04:45.006376+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2014_21064e0b2251.xls",
+    "sha256": "21064e0b22519b23f191fdae316bbf809b223f27a85a8495b366fb35a0804e25",
+    "bytes": 252416
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2015.xls",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2015final.xls",
+    "utc": "2026-11-17T10:04:45.007193+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2015_d53f8d183f6b.xls",
+    "sha256": "d53f8d183f6b5f58a4911c20135dd840cc4fc816602e3310bbf27c3e45882d1d",
+    "bytes": 242688
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2016.xls",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2016final.xls",
+    "utc": "2026-11-17T10:04:45.007838+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2016_ff8614b26d10.xls",
+    "sha256": "ff8614b26d1032f07aedf1a6bedec09b3f204bd64d23b4098915d08734f65c88",
+    "bytes": 230400
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2017.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2017final.xlsx",
+    "utc": "2026-11-17T10:04:45.008451+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2017_9641b453da62.xlsx",
+    "sha256": "9641b453da622347d7effdd058b021422d4b8672af2b75829efc2c70f2de71ec",
+    "bytes": 113202
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2018.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2018final.xlsx",
+    "utc": "2026-11-17T10:04:45.011228+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2018_68c185358336.xlsx",
+    "sha256": "68c185358336e45217bf7d87e5a1d87f8cab0a33b9294438de9ca733d16b5131",
+    "bytes": 104984
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2019.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2019final.xlsx",
+    "utc": "2026-11-17T10:04:45.013287+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2019_fc758e316d44.xlsx",
+    "sha256": "fc758e316d44989fe31d8118f7fb9e06b5d11fd6b28a0e90e02fd5fc6c27081a",
+    "bytes": 100563
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2020.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2020final.xlsx",
+    "utc": "2026-11-17T10:04:45.016268+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2020_f63904dadcdb.xlsx",
+    "sha256": "f63904dadcdb06a730823475bd9cc0b384e0a7ab2b7b63695793e06d69366270",
+    "bytes": 95222
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2021.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2021final.xlsx",
+    "utc": "2026-11-17T10:04:45.018786+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2021_04cd402c04df.xlsx",
+    "sha256": "04cd402c04df9fce9b24c35c0e8c7c9a4240130cabb051ad754f5e3ba1f7a1e5",
+    "bytes": 106191
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2022.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2022final.xlsx",
+    "utc": "2026-11-17T10:04:45.020115+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2022_b8cdbd4651af.xlsx",
+    "sha256": "b8cdbd4651aff8c97433252e426c460dbae8bf91868c41cc01580dfb859d19d7",
+    "bytes": 102695
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2023.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2023final.xlsx",
+    "utc": "2026-11-17T10:04:45.020806+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2023_268e79b344d0.xlsx",
+    "sha256": "268e79b344d04cb6cc46960f64c05e4bcdf82e5b82338e05512dc8b3776c27d6",
+    "bytes": 100680
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2024.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2024final.xlsx",
+    "utc": "2026-11-17T10:04:45.021272+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2024_24c7106b9711.xlsx",
+    "sha256": "24c7106b9711f339e898141ce0f75f59fccd023ded50c7217fe1c60a37f806d5",
+    "bytes": 90065
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_2025.xlsx",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-2025final.xlsx",
+    "utc": "2026-11-17T10:04:45.022127+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_2025_5890d90e227d.xlsx",
+    "sha256": "5890d90e227ddff14e2beadf231a7a5792c6328f697466f4e2383982a600780b",
+    "bytes": 92432
+  },
+  {
+    "sector": "energy",
+    "name": "ICEelectric_earlier.zip",
+    "url": "https://www.eia.gov/electricity/wholesale/xls/archive/ice_electric-historical.zip",
+    "utc": "2026-11-17T10:04:45.023334+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ICEelectric_earlier_53952988ff92.zip",
+    "sha256": "53952988ff92e6014ef5b4fa8e2a9c028a0fd55e6f3ee9e91ec6dbc2f3eb28d0",
+    "bytes": 880828
+  }
+]

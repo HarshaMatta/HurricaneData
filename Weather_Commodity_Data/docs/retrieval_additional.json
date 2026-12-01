@@ -1,0 +1,52 @@
+[
+  {
+    "sector": "agriculture",
+    "name": "oilseeds.csv",
+    "url": "https://www.ers.usda.gov/media/5218/all-tables-oil-crops-yearbook.csv",
+    "utc": "2026-11-17T09:56:15.379480+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/oilseeds_112e1f4c1b31.csv",
+    "sha256": "112e1f4c1b318a3560aeffffb3c47b4248a069425d65d84217f85dc894c7b9b1",
+    "bytes": 8025717
+  },
+  {
+    "sector": "agriculture",
+    "name": "rice.csv",
+    "url": "https://www.ers.usda.gov/media/5664/us-rough-and-milled-rice-prices-monthly-and-marketing-year.csv",
+    "utc": "2026-11-17T09:56:15.380275+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/rice_0540664c184b.csv",
+    "sha256": "0540664c184b0b43a12ead4266c4be3c00696bcd4d6638193ef9273cf2e50cba",
+    "bytes": 1604673
+  },
+  {
+    "sector": "agriculture",
+    "name": "sugar.csv",
+    "url": "https://www.ers.usda.gov/media/5170/world-us-and-mexican-sugar-and-corn-sweetener-prices.csv",
+    "utc": "2026-11-17T09:56:15.381117+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/sugar_e90bf0e5402f.csv",
+    "sha256": "e90bf0e5402fcc72f214a00222e1ebd2e771147e87ed8622a95d1d2606bec9f7",
+    "bytes": 10918622
+  },
+  {
+    "sector": "livestock",
+    "name": "historical_meat.csv",
+    "url": "https://www.ers.usda.gov/media/5028/historical-monthly-price-spread-data-for-beef-pork-broilers.csv",
+    "utc": "2026-11-17T09:56:15.382162+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/livestock/historical_meat_5ce104c88f3e.csv",
+    "sha256": "5ce104c88f3ee808cb36072254164f2dccb7fb78c2116d78338a60ab1ea39f2a",
+    "bytes": 1170589
+  },
+  {
+    "sector": "other",
+    "name": "Omaha_ethanol.pdf",
+    "url": "https://dwee.nebraska.gov/sites/default/files/publications/66_Ethanol_1.pdf",
+    "utc": "2026-11-17T09:56:15.383123+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/Omaha_ethanol_f11972f18bb0.pdf",
+    "sha256": "f11972f18bb062851c3a30ece917970aee09db80526e6ad46fbfe51fa9eac1c3",
+    "bytes": 42340
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "sector": "energy",
+    "name": "DCOILWTICO.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
+    "utc": "2026-11-17T09:53:31.326700+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/DCOILWTICO_2bab6974f96b.csv",
+    "sha256": "2bab6974f96b57b1fe1bdfe6fd2edd44ae041dc135060dddc479ef1994a02bc3",
+    "bytes": 176237
+  },
+  {
+    "sector": "energy",
+    "name": "DCOILBRENTEU.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+    "utc": "2026-11-17T09:53:31.327430+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/DCOILBRENTEU_24c21dcefd22.csv",
+    "sha256": "24c21dcefd22454f23390f58e8472c6b8a3cdea283d6cc5b7cfade9fede1d985",
+    "bytes": 170465
+  },
+  {
+    "sector": "energy",
+    "name": "DHHNGSP.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP",
+    "utc": "2026-11-17T09:53:31.328169+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/DHHNGSP_7fc71f76d901.csv",
+    "sha256": "7fc71f76d90130f07537a142e6bdc3c633b90ac03ea954f6438ed981026bac41",
+    "bytes": 116489
+  },
+  {
+    "sector": "energy",
+    "name": "DGASUSGULF.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGASUSGULF",
+    "utc": "2026-11-17T09:53:31.328797+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/DGASUSGULF_36066f591261.csv",
+    "sha256": "36066f59126117d9b9d9997845f11fe7e9839edca5071023de4785fb16ede5f3",
+    "bytes": 172854
+  },
+  {
+    "sector": "energy",
+    "name": "DDFUELUSGULF.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELUSGULF",
+    "utc": "2026-11-17T09:53:31.329295+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/DDFUELUSGULF_7987c9233888.csv",
+    "sha256": "7987c9233888e8229e4c2ecf234d909ca520c20d9cbedac52588d6cb788b6f93",
+    "bytes": 89566
+  },
+  {
+    "sector": "energy",
+    "name": "DHOILNYH.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHOILNYH",
+    "utc": "2026-11-17T09:53:31.330042+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/DHOILNYH_9326c80e4fb1.csv",
+    "sha256": "9326c80e4fb14d03d4f3c51d3ff0fa3f9aceb606e3b43cf34bc9ad611344f6ba",
+    "bytes": 170792
+  },
+  {
+    "sector": "energy",
+    "name": "DJFUELUSGULF.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJFUELUSGULF",
+    "utc": "2026-11-17T09:53:31.331406+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/DJFUELUSGULF_35df3ee3a1ea.csv",
+    "sha256": "35df3ee3a1ea0f906bcda076445fbeaef85811ceaab3468832f704e45326c352",
+    "bytes": 155051
+  },
+  {
+    "sector": "energy",
+    "name": "DPROPANEMBTX.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DPROPANEMBTX",
+    "utc": "2026-11-17T09:53:31.332464+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/DPROPANEMBTX_17f8bd2e2c3f.csv",
+    "sha256": "17f8bd2e2c3f0f33dc8fa6277404af8d0afae83d488173e58d061ba4775aea04",
+    "bytes": 148310
+  },
+  {
+    "sector": "forestry",
+    "name": "WPU0811.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU0811",
+    "utc": "2026-11-17T09:53:31.335854+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/forestry/WPU0811_01dbcb1da330.csv",
+    "sha256": "01dbcb1da33029ebe21cf4f5467c8b83bfe23e2a8346a59ff66bd517d0e21ff7",
+    "bytes": 17848
+  },
+  {
+    "sector": "forestry",
+    "name": "WPU0911.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU0911",
+    "utc": "2026-11-17T09:53:31.336496+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/forestry/WPU0911_2adf840375d9.csv",
+    "sha256": "2adf840375d9702e9c1931fa1c81f75e4ceeb1a5b6b8c4ed6ce7f3242b311af1",
+    "bytes": 22169
+  },
+  {
+    "sector": "other",
+    "name": "WPU066.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU066",
+    "utc": "2026-11-17T09:53:36.006965+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/WPU066_0a400dc8df82.csv",
+    "sha256": "0a400dc8df82a1f67fc845c05854724fed84ab62955487a5d995c32f33bf70c9",
+    "bytes": 17809
+  },
+  {
+    "sector": "other",
+    "name": "WPU0652.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU0652",
+    "utc": "2026-11-17T09:53:36.068428+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/WPU0652_8fe379dcaec6.csv",
+    "sha256": "8fe379dcaec63e892d7eb09bdd2f604c31034cccc59a0f4436710e6a8e5aa2f1",
+    "bytes": 20716
+  },
+  {
+    "sector": "energy",
+    "name": "RWTC.xls",
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls",
+    "utc": "2026-11-17T09:53:36.075343+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/RWTC_97903eda6ea2.xls",
+    "sha256": "97903eda6ea27179de72481058755a219d714130f6e746ac480da80f3084e191",
+    "bytes": 472064
+  },
+  {
+    "sector": "energy",
+    "name": "RBRTE.xls",
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
+    "utc": "2026-11-17T09:53:36.086160+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/RBRTE_e37f0a6f81a1.xls",
+    "sha256": "e37f0a6f81a10627d90ad22943d6945a11ce4e08fb28eea84479037f53e31405",
+    "bytes": 453120
+  },
+  {
+    "sector": "energy",
+    "name": "EER_EPMRU_PF4_RGC_DPG.xls",
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_RGC_DPGd.xls",
+    "utc": "2026-11-17T09:53:36.100336+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/EER_EPMRU_PF4_RGC_DPG_2701f38ddfb0.xls",
+    "sha256": "2701f38ddfb0824ceda07ea1a8d1cb7f850e93aba8deb08dab29fcf5c8eeb7a7",
+    "bytes": 521728
+  },
+  {
+    "sector": "energy",
+    "name": "EER_EPD2DXL0_PF4_RGC_DPG.xls",
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_RGC_DPGd.xls",
+    "utc": "2026-11-17T09:53:36.151283+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/EER_EPD2DXL0_PF4_RGC_DPG_d3a059feba46.xls",
+    "sha256": "d3a059feba4661d1f48e9e01c2414258dc14c89d68dbd6e0e78e78a10483b8c5",
+    "bytes": 298496
+  },
+  {
+    "sector": "energy",
+    "name": "EER_EPD2F_PF4_Y35NY_DPG.xls",
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2F_PF4_Y35NY_DPGd.xls",
+    "utc": "2026-11-17T09:53:36.415363+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/EER_EPD2F_PF4_Y35NY_DPG_d9a8feed7885.xls",
+    "sha256": "d9a8feed788524242afb9ed01b7d55a4106de83c57918380db958865911f6eb4",
+    "bytes": 501760
+  },
+  {
+    "sector": "energy",
+    "name": "EER_EPJK_PF4_RGC_DPG.xls",
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPJK_PF4_RGC_DPGd.xls",
+    "utc": "2026-11-17T09:53:36.448082+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/EER_EPJK_PF4_RGC_DPG_6e17240f6389.xls",
+    "sha256": "6e17240f638968bb20d29946d23d5b619366d504ca79bb52ea42917df2a1984e",
+    "bytes": 461824
+  },
+  {
+    "sector": "energy",
+    "name": "EER_EPLLPA_PF4_Y44MB_DPG.xls",
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPLLPA_PF4_Y44MB_DPGd.xls",
+    "utc": "2026-11-17T09:53:36.456027+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/EER_EPLLPA_PF4_Y44MB_DPG_ff6a11ca1352.xls",
+    "sha256": "ff6a11ca1352201f783d89618570ec9158b9e82aafc42a845b8a65ae9ab0480d",
+    "bytes": 460800
+  },
+  {
+    "sector": "energy",
+    "name": "RNGWHHD.xls",
+    "url": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls",
+    "utc": "2026-11-17T09:53:36.509387+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/RNGWHHD_c8aa4eae3731.xls",
+    "sha256": "c8aa4eae3731fe80bc31a4c628e32d0012c343be35ed3c0e5c7829f900a95070",
+    "bytes": 296448
+  },
+  {
+    "sector": "energy",
+    "name": "US_LNG_exports.xls",
+    "url": "https://www.eia.gov/dnav/ng/hist_xls/N9133US3m.xls",
+    "utc": "2026-11-17T09:53:38.927503+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/US_LNG_exports_fa36a23cb43c.xls",
+    "sha256": "fa36a23cb43cc005f4a187e7c7a538305533e0d07e924a1f17afc85aefd1cceb",
+    "bytes": 41472
+  },
+  {
+    "sector": "other",
+    "name": "Pink_Sheet_official.xlsx",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "utc": "2026-11-17T09:53:39.023834+00:00",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "sector": "other",
+    "name": "Pink_Sheet_Oct2026.xlsx",
+    "url": "https://raw.githubusercontent.com/dubilava/markets/main/data/raw/CMO-Historical-Data-Monthly_2026-10-02.xlsx",
+    "utc": "2026-11-17T09:53:39.055711+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/Pink_Sheet_Oct2026_ea1c35082787.xlsx",
+    "sha256": "ea1c350827878ea3bbe30e3cda16a13fd3bd5b409b8458940dc94a36b5a33154",
+    "bytes": 586099
+  },
+  {
+    "sector": "livestock",
+    "name": "livestock-prices.xlsx",
+    "url": "https://www.ers.usda.gov/media/5536/livestock-prices.xlsx",
+    "utc": "2026-11-17T09:53:39.063277+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/livestock/livestock-prices_1cae9ed5aacd.xlsx",
+    "sha256": "1cae9ed5aacd6edf8abafe7a6abcc0a6aabe28538074032289e108646d51ffcd",
+    "bytes": 107382
+  },
+  {
+    "sector": "livestock",
+    "name": "wholesale-prices.xlsx",
+    "url": "https://www.ers.usda.gov/media/5538/wholesale-prices.xlsx",
+    "utc": "2026-11-17T09:53:39.108779+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/livestock/wholesale-prices_f4c7a544fcaa.xlsx",
+    "sha256": "f4c7a544fcaa508da44a8f54d2f12f051ecfe4310c4a65a66325fc677de248b7",
+    "bytes": 104281
+  },
+  {
+    "sector": "other",
+    "name": "deqi-uken.csv",
+    "url": "https://agtransport.usda.gov/api/views/deqi-uken/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:53:39.116177+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/deqi-uken_76816cfbcea7.csv",
+    "sha256": "76816cfbcea71a05921084babaa9f2579c6ebd28ee782822dbeaeb75f10971bf",
+    "bytes": 336091
+  },
+  {
+    "sector": "other",
+    "name": "deqi-uken.json",
+    "url": "https://agtransport.usda.gov/api/views/deqi-uken.json",
+    "utc": "2026-11-17T09:53:39.119146+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/deqi-uken_5c479fd430b0.json",
+    "sha256": "5c479fd430b09bc1feac27b61a31b312faab749f0cc15ffae3c720e401ad3ddf",
+    "bytes": 16284
+  },
+  {
+    "sector": "other",
+    "name": "svms-9yya.csv",
+    "url": "https://agtransport.usda.gov/api/views/svms-9yya/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:53:39.155632+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/svms-9yya_3cf7a9a179c6.csv",
+    "sha256": "3cf7a9a179c64ab81f98550ca0e8ca639eb4ce394579824d37492e2f3af5c974",
+    "bytes": 332334
+  },
+  {
+    "sector": "other",
+    "name": "svms-9yya.json",
+    "url": "https://agtransport.usda.gov/api/views/svms-9yya.json",
+    "utc": "2026-11-17T09:53:40.011829+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/svms-9yya_327790b40dca.json",
+    "sha256": "327790b40dcac650f8dc788cc185a2e7b17a9378f67fa35ed79fe51ac27ac160",
+    "bytes": 18618
+  },
+  {
+    "sector": "other",
+    "name": "uuhv-5etw.csv",
+    "url": "https://agtransport.usda.gov/api/views/uuhv-5etw/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:53:40.099437+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/uuhv-5etw_c118a5a7ec4b.csv",
+    "sha256": "c118a5a7ec4be6b2476dbb90efa7a14448f84952271379aee7e707f0e66a3f7f",
+    "bytes": 332223
+  },
+  {
+    "sector": "other",
+    "name": "uuhv-5etw.json",
+    "url": "https://agtransport.usda.gov/api/views/uuhv-5etw.json",
+    "utc": "2026-11-17T09:53:41.619521+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/uuhv-5etw_f6695e13e081.json",
+    "sha256": "f6695e13e0814ab687dbf91e3154f3b518e15967b1ac8f69c588b4e1eba70f16",
+    "bytes": 16787
+  },
+  {
+    "sector": "other",
+    "name": "7spn-fbua.csv",
+    "url": "https://agtransport.usda.gov/api/views/7spn-fbua/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:53:41.620619+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/7spn-fbua_af296f94e5e5.csv",
+    "sha256": "af296f94e5e5bce12791d68f05cbf586d7a6fc0e2733f69b9725c16f036bca77",
+    "bytes": 1585394
+  },
+  {
+    "sector": "other",
+    "name": "7spn-fbua.json",
+    "url": "https://agtransport.usda.gov/api/views/7spn-fbua.json",
+    "utc": "2026-11-17T09:53:41.979647+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/7spn-fbua_20486afba2c6.json",
+    "sha256": "20486afba2c6783cf2978cf66eeae728771d37316344a06e79a3cb3778b03cd0",
+    "bytes": 15637
+  },
+  {
+    "sector": "other",
+    "name": "8uye-ieij.csv",
+    "url": "https://agtransport.usda.gov/api/views/8uye-ieij/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:53:42.021662+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/8uye-ieij_248f1643bb8a.csv",
+    "sha256": "248f1643bb8a36d1bfe3cdbc3b3e5f2e5aeba64273ed6df87910f38b98bda413",
+    "bytes": 59859
+  },
+  {
+    "sector": "other",
+    "name": "8uye-ieij.json",
+    "url": "https://agtransport.usda.gov/api/views/8uye-ieij.json",
+    "utc": "2026-11-17T09:53:42.171708+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/8uye-ieij_80c1c8e1b091.json",
+    "sha256": "80c1c8e1b091a7d5a825ad9c93166d4e927a428d522ab1704b9b2aaa19a6b746",
+    "bytes": 20984
+  },
+  {
+    "sector": "other",
+    "name": "ehic-wtxb.csv",
+    "url": "https://agtransport.usda.gov/api/views/ehic-wtxb/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:53:42.223637+00:00",
+    "status": "failed",
+    "error": "unexpected CSV header"
+  },
+  {
+    "sector": "other",
+    "name": "ehic-wtxb.json",
+    "url": "https://agtransport.usda.gov/api/views/ehic-wtxb.json",
+    "utc": "2026-11-17T09:53:42.372547+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/ehic-wtxb_d32adee3efad.json",
+    "sha256": "d32adee3efad8e4540a52f842268505557a275957325d09df5c2c01f8a13d8d1",
+    "bytes": 5561
+  },
+  {
+    "sector": "other",
+    "name": "7is6-abe5.csv",
+    "url": "https://agtransport.usda.gov/api/views/7is6-abe5/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:53:42.538425+00:00",
+    "status": "failed",
+    "error": "unexpected CSV header"
+  },
+  {
+    "sector": "other",
+    "name": "7is6-abe5.json",
+    "url": "https://agtransport.usda.gov/api/views/7is6-abe5.json",
+    "utc": "2026-11-17T09:53:44.563662+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/7is6-abe5_b5a43277628e.json",
+    "sha256": "b5a43277628e4d47dc8cd32114379d65fab88a07061a3e96d881bc667a884810",
+    "bytes": 7474
+  }
+]

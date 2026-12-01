@@ -1,0 +1,13 @@
+file,member,node,first_day,last_day,days,numeric_hourly_LMP,missing_or_nonnumeric_hour,duplicate_day_keys,absent_days_in_span
+Energy_Data/raw/commodity_prices/energy/MISO_2022_Oct-Dec,2022_Oct-Dec_RT_LMPs.csv,LOUISIANA.HUB,2022-10-01,2022-12-31,92,2208,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2023_Apr-Jun,2023_Apr-Jun_RT_LMPs.csv,LOUISIANA.HUB,2023-04-01,2023-06-30,91,2184,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2023_Jan-Mar,RT.csv,LOUISIANA.HUB,2023-01-01,2023-03-31,90,2160,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2023_Jul-Sep,RT.csv,LOUISIANA.HUB,2023-07-01,2023-09-30,92,2208,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2023_Oct-Dec,RT.csv,LOUISIANA.HUB,2023-10-01,2023-12-31,92,2208,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2024_Apr-Jun,RT.csv,LOUISIANA.HUB,2024-04-01,2024-06-30,91,2184,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2024_Jan-Mar,RT.csv,LOUISIANA.HUB,2024-01-01,2024-03-31,91,2184,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2024_Jul-Sep,RT.csv,LOUISIANA.HUB,2024-07-01,2024-09-30,92,2208,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2024_Oct-Dec,RT.csv,LOUISIANA.HUB,2024-10-01,2024-12-31,92,2208,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2025_Apr-Jun,RT.csv,LOUISIANA.HUB,2025-04-01,2025-06-30,91,2184,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2025_Jul-Sep,RT.csv,LOUISIANA.HUB,2025-07-01,2025-09-30,92,2208,0,0,0
+Energy_Data/raw/commodity_prices/energy/MISO_2025_Oct-Dec,RT.csv,LOUISIANA.HUB,2025-10-01,2025-12-31,92,2208,0,0,0

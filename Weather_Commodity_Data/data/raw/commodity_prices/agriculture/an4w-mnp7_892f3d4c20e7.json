@@ -1,0 +1,1102 @@
+{
+  "id" : "an4w-mnp7",
+  "name" : "Grain Price Spreads",
+  "assetType" : "dataset",
+  "attribution" : "USDA AMS",
+  "averageRating" : 0,
+  "category" : "Grain",
+  "createdAt" : 1590172253,
+  "description" : "A \"spread\" can have multiple meanings, but it generally implies a difference between two comparable measures. These can be differences across space, across time, or across anything with a similar attribute. For example, in the stock market, there is a spread between the highest price a buyer is willing to pay and the lowest price a seller is willing to accept.\n\nIn this dataset, spread refers to differences in prices between two locations, an origin (e.g., Illinois, Iowa, etc.) and a destination (e.g., Louisiana Gulf, Pacific Northwest, etc.). Mathematically, it is the destination price minus the origin price.\n\nPrice spreads are closely linked to transportation. They tend to reflect the costs of moving goods from one point to another, all else constant. Fluctuations in spreads can change the flow of goods (where it may be more profitable to ship to a different location), as well as indicate changes in transportation availability (e.g., disruptions). For more information on how price spreads are linked to transportation, see the story, \"Grain Prices, Basis, and Transportation\" (https://agtransport.usda.gov/stories/s/sjmk-tkh6).\n\nThis is one of three companion datasets. The other two are grain prices (https://agtransport.usda.gov/d/g92w-8cn7) and grain basis (https://agtransport.usda.gov/d/v85y-3hep). These datasets are separate, because the coverage lengths differ and missing values are removed (e.g., there needs to be a cash price and a futures price to have a basis price, and there needs to be both an origin and a destination to have a price spread).\n\nThe origin and destination prices come from the grain prices dataset.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "agtransport.usda.gov",
+  "downloadCount" : 386,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 34324695,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1591227849,
+  "publicationGroup" : 17150070,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1794504155,
+  "rowsUpdatedBy" : "aiqt-4thn",
+  "tableId" : 17193401,
+  "totalTimesRated" : 0,
+  "viewCount" : 6512,
+  "viewLastModified" : 1794504148,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1636572660,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 4218638,
+    "submissionObject" : "revision",
+    "submissionOutcome" : "update_published_asset",
+    "submittedAt" : 1636572262,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    },
+    "submissionDetails" : {
+      "id" : 102
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1636572681,
+      "failureCount" : 1,
+      "startedAt" : 1636572681,
+      "status" : "failure"
+    },
+    "submitter" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    }
+  }, {
+    "reviewedAt" : 1591022876,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 2278799,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1590994011,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1591022876,
+      "failureCount" : 0,
+      "startedAt" : 1591022876,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "xrrb-7i7w",
+      "displayName" : "Peter Caffarelli"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 4623
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 472227972,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Week ending date, ranging from 2000 to the present.",
+    "fieldName" : "date",
+    "position" : 1,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 102539312,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "2026-11-06T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2020-09-04T00:00:00.000",
+        "count" : "64"
+      }, {
+        "item" : "2020-08-28T00:00:00.000",
+        "count" : "64"
+      }, {
+        "item" : "2020-09-11T00:00:00.000",
+        "count" : "62"
+      }, {
+        "item" : "2020-09-18T00:00:00.000",
+        "count" : "60"
+      }, {
+        "item" : "2020-09-25T00:00:00.000",
+        "count" : "60"
+      }, {
+        "item" : "2023-07-14T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2022-04-14T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2023-07-21T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2023-07-07T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2023-07-28T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2021-11-12T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2022-11-11T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2020-08-21T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2022-04-22T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2022-10-07T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2021-11-05T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2022-04-29T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2022-10-21T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2022-10-14T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2022-10-28T00:00:00.000",
+        "count" : "58"
+      } ],
+      "smallest" : "2000-01-07T00:00:00.000",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 472227973,
+    "name" : "Week",
+    "dataTypeName" : "number",
+    "description" : "Week number calculated from the reported week ending date (Date field). Week 1 is the first week of the year with a week ending date falling on or after January 4. In other words, it is the first reported week of data which includes four days in the new year. Values range from 1 to 52 or 53, depending on the year.",
+    "fieldName" : "week",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539314,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "53",
+      "null" : "0",
+      "top" : [ {
+        "item" : "44",
+        "count" : "753"
+      }, {
+        "item" : "43",
+        "count" : "742"
+      }, {
+        "item" : "15",
+        "count" : "729"
+      }, {
+        "item" : "33",
+        "count" : "726"
+      }, {
+        "item" : "38",
+        "count" : "723"
+      }, {
+        "item" : "36",
+        "count" : "723"
+      }, {
+        "item" : "34",
+        "count" : "722"
+      }, {
+        "item" : "25",
+        "count" : "721"
+      }, {
+        "item" : "32",
+        "count" : "721"
+      }, {
+        "item" : "42",
+        "count" : "721"
+      }, {
+        "item" : "29",
+        "count" : "720"
+      }, {
+        "item" : "37",
+        "count" : "719"
+      }, {
+        "item" : "31",
+        "count" : "717"
+      }, {
+        "item" : "35",
+        "count" : "715"
+      }, {
+        "item" : "39",
+        "count" : "713"
+      }, {
+        "item" : "12",
+        "count" : "712"
+      }, {
+        "item" : "14",
+        "count" : "712"
+      }, {
+        "item" : "24",
+        "count" : "712"
+      }, {
+        "item" : "20",
+        "count" : "711"
+      }, {
+        "item" : "22",
+        "count" : "709"
+      } ],
+      "smallest" : "1",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227974,
+    "name" : "Month",
+    "dataTypeName" : "number",
+    "description" : "Month number calculated from the reported week ending date (Date field). Week ending dates falling before the fourth day of the month are assigned to the previous month. For example, a week ending date falling on February 1st, 2nd, or 3rd would correspond to “1” (January), since there are less than four days in the reported week that fall in February. Values range from 1 through 12, where 1 refers to January, 2 to February, etc.",
+    "fieldName" : "month",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539316,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "12",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8",
+        "count" : "3178"
+      }, {
+        "item" : "10",
+        "count" : "3171"
+      }, {
+        "item" : "9",
+        "count" : "3133"
+      }, {
+        "item" : "6",
+        "count" : "3120"
+      }, {
+        "item" : "5",
+        "count" : "3102"
+      }, {
+        "item" : "4",
+        "count" : "3070"
+      }, {
+        "item" : "3",
+        "count" : "3056"
+      }, {
+        "item" : "7",
+        "count" : "2980"
+      }, {
+        "item" : "1",
+        "count" : "2900"
+      }, {
+        "item" : "2",
+        "count" : "2668"
+      }, {
+        "item" : "11",
+        "count" : "2631"
+      }, {
+        "item" : "12",
+        "count" : "2519"
+      } ],
+      "smallest" : "1",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227975,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "description" : "Year number calculated from the reported week ending date (Date field). Week ending dates falling on or after January 4 correspond to the calendar year of the reported week. Week ending dates falling on or before January 3 correspond to the previous calendar year. For example, a week ending date falling on January 2, 2018 would be “2017.” Values range from 2000 to the present.",
+    "fieldName" : "year",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539318,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "2026",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2023",
+        "count" : "2821"
+      }, {
+        "item" : "2022",
+        "count" : "2798"
+      }, {
+        "item" : "2024",
+        "count" : "2611"
+      }, {
+        "item" : "2025",
+        "count" : "2609"
+      }, {
+        "item" : "2020",
+        "count" : "2599"
+      }, {
+        "item" : "2021",
+        "count" : "2503"
+      }, {
+        "item" : "2026",
+        "count" : "2125"
+      }, {
+        "item" : "2019",
+        "count" : "1148"
+      }, {
+        "item" : "2001",
+        "count" : "978"
+      }, {
+        "item" : "2002",
+        "count" : "976"
+      }, {
+        "item" : "2000",
+        "count" : "976"
+      }, {
+        "item" : "2005",
+        "count" : "944"
+      }, {
+        "item" : "2004",
+        "count" : "941"
+      }, {
+        "item" : "2003",
+        "count" : "914"
+      }, {
+        "item" : "2010",
+        "count" : "880"
+      }, {
+        "item" : "2011",
+        "count" : "879"
+      }, {
+        "item" : "2006",
+        "count" : "878"
+      }, {
+        "item" : "2017",
+        "count" : "857"
+      }, {
+        "item" : "2014",
+        "count" : "853"
+      }, {
+        "item" : "2009",
+        "count" : "851"
+      } ],
+      "smallest" : "2000",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 472227976,
+    "name" : "Commodity",
+    "dataTypeName" : "text",
+    "description" : "The commodity: corn, soybeans, hard red winter wheat, hard red spring wheat, soft red winter wheat, and durum wheat.",
+    "fieldName" : "commodity",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102539320,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "Soybeans",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Corn",
+        "count" : "9347"
+      }, {
+        "item" : "Hard Red Winter Wheat",
+        "count" : "9135"
+      }, {
+        "item" : "Soybeans",
+        "count" : "7737"
+      }, {
+        "item" : "Hard Red Spring Wheat",
+        "count" : "7304"
+      }, {
+        "item" : "Soft Red Winter Wheat",
+        "count" : "1537"
+      }, {
+        "item" : "Durum Wheat",
+        "count" : "468"
+      } ],
+      "smallest" : "Corn",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227977,
+    "name" : "Origin Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the origin.",
+    "fieldName" : "origin",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102539322,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "Washington",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Montana",
+        "count" : "5715"
+      }, {
+        "item" : "Illinois",
+        "count" : "5014"
+      }, {
+        "item" : "North Dakota",
+        "count" : "4957"
+      }, {
+        "item" : "Nebraska",
+        "count" : "3839"
+      }, {
+        "item" : "Iowa",
+        "count" : "2887"
+      }, {
+        "item" : "Oklahoma",
+        "count" : "2661"
+      }, {
+        "item" : "Indiana",
+        "count" : "2057"
+      }, {
+        "item" : "Ohio",
+        "count" : "2057"
+      }, {
+        "item" : "South Dakota",
+        "count" : "1607"
+      }, {
+        "item" : "Kansas",
+        "count" : "1462"
+      }, {
+        "item" : "Washington",
+        "count" : "1074"
+      }, {
+        "item" : "Minnesota",
+        "count" : "896"
+      }, {
+        "item" : "Southeast",
+        "count" : "725"
+      }, {
+        "item" : "North Carolina",
+        "count" : "577"
+      } ],
+      "smallest" : "Illinois",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227978,
+    "name" : "Origin Latitude",
+    "dataTypeName" : "number",
+    "description" : "The latitude of the origin.",
+    "fieldName" : "origin_lat",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539325,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "47.84556876",
+      "null" : "0",
+      "top" : [ {
+        "item" : "47.84556876",
+        "count" : "5715"
+      }, {
+        "item" : "40.375496169",
+        "count" : "5014"
+      }, {
+        "item" : "47.679480598",
+        "count" : "4957"
+      }, {
+        "item" : "41.819007761",
+        "count" : "3839"
+      }, {
+        "item" : "42.291882538",
+        "count" : "2887"
+      }, {
+        "item" : "35.733534143",
+        "count" : "2661"
+      }, {
+        "item" : "40.332056338",
+        "count" : "2057"
+      }, {
+        "item" : "39.665215742",
+        "count" : "2057"
+      }, {
+        "item" : "44.754853034",
+        "count" : "1607"
+      }, {
+        "item" : "38.597245575",
+        "count" : "1462"
+      }, {
+        "item" : "47.289352001",
+        "count" : "1074"
+      }, {
+        "item" : "44.505294128",
+        "count" : "896"
+      }, {
+        "item" : "33.781824929",
+        "count" : "725"
+      }, {
+        "item" : "36.148352477",
+        "count" : "577"
+      } ],
+      "smallest" : "33.781824929",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227979,
+    "name" : "Origin Longitude",
+    "dataTypeName" : "number",
+    "description" : "The longitude of the origin.",
+    "fieldName" : "origin_lon",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539329,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "-77.5422684",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-109.3523065",
+        "count" : "5715"
+      }, {
+        "item" : "-89.33530089",
+        "count" : "5014"
+      }, {
+        "item" : "-98.73413359",
+        "count" : "4957"
+      }, {
+        "item" : "-98.86763397",
+        "count" : "3839"
+      }, {
+        "item" : "-93.11318917",
+        "count" : "2887"
+      }, {
+        "item" : "-97.23598825",
+        "count" : "2661"
+      }, {
+        "item" : "-82.94661222",
+        "count" : "2057"
+      }, {
+        "item" : "-85.98881864",
+        "count" : "2057"
+      }, {
+        "item" : "-98.78348317",
+        "count" : "1607"
+      }, {
+        "item" : "-97.20768667",
+        "count" : "1462"
+      }, {
+        "item" : "-118.4913208",
+        "count" : "1074"
+      }, {
+        "item" : "-94.26975669",
+        "count" : "896"
+      }, {
+        "item" : "-91.30436658",
+        "count" : "725"
+      }, {
+        "item" : "-77.5422684",
+        "count" : "577"
+      } ],
+      "smallest" : "-118.4913208",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227980,
+    "name" : "Destination Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the destination.",
+    "fieldName" : "destination",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102539334,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "Portland",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Gulf - Louisiana",
+        "count" : "16244"
+      }, {
+        "item" : "Portland",
+        "count" : "8517"
+      }, {
+        "item" : "Gulf - Texas",
+        "count" : "4806"
+      }, {
+        "item" : "Atlantic Coast",
+        "count" : "2489"
+      }, {
+        "item" : "Great Lakes - Duluth",
+        "count" : "2016"
+      }, {
+        "item" : "Great Lakes - Toledo",
+        "count" : "1456"
+      } ],
+      "smallest" : "Atlantic Coast",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227981,
+    "name" : "Destination Latitude",
+    "dataTypeName" : "number",
+    "description" : "The latitude of the destination.",
+    "fieldName" : "destination_lat",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539336,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "46.82275662",
+      "null" : "0",
+      "top" : [ {
+        "item" : "30.155915499",
+        "count" : "16244"
+      }, {
+        "item" : "46.82275662",
+        "count" : "8517"
+      }, {
+        "item" : "28.936548032",
+        "count" : "4806"
+      }, {
+        "item" : "39.411999172",
+        "count" : "2489"
+      }, {
+        "item" : "46.754727634",
+        "count" : "2016"
+      }, {
+        "item" : "41.630986264",
+        "count" : "1456"
+      } ],
+      "smallest" : "28.936548032",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227982,
+    "name" : "Destination Longitude",
+    "dataTypeName" : "number",
+    "description" : "The longitude of the destination.",
+    "fieldName" : "destination_lon",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539338,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "-73.79947778",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-89.06658215",
+        "count" : "16244"
+      }, {
+        "item" : "-124.1003748",
+        "count" : "8517"
+      }, {
+        "item" : "-94.79742048",
+        "count" : "4806"
+      }, {
+        "item" : "-73.79947778",
+        "count" : "2489"
+      }, {
+        "item" : "-92.13952836",
+        "count" : "2016"
+      }, {
+        "item" : "-83.22451955",
+        "count" : "1456"
+      } ],
+      "smallest" : "-124.1003748",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227983,
+    "name" : "Origin-Destination",
+    "dataTypeName" : "text",
+    "description" : "The name of the origin-destination pair.",
+    "fieldName" : "origin_destination",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102549709,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "Washington-Portland",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Illinois-Gulf - Louisiana",
+        "count" : "3942"
+      }, {
+        "item" : "Iowa-Gulf - Louisiana",
+        "count" : "2721"
+      }, {
+        "item" : "Montana-Portland",
+        "count" : "2431"
+      }, {
+        "item" : "North Dakota-Gulf - Louisiana",
+        "count" : "2051"
+      }, {
+        "item" : "Nebraska-Gulf - Louisiana",
+        "count" : "1724"
+      }, {
+        "item" : "North Dakota-Portland",
+        "count" : "1492"
+      }, {
+        "item" : "Oklahoma-Portland",
+        "count" : "1342"
+      }, {
+        "item" : "Oklahoma-Gulf - Texas",
+        "count" : "1319"
+      }, {
+        "item" : "Montana-Gulf - Louisiana",
+        "count" : "1237"
+      }, {
+        "item" : "Montana-Gulf - Texas",
+        "count" : "1172"
+      }, {
+        "item" : "Nebraska-Portland",
+        "count" : "1152"
+      }, {
+        "item" : "North Dakota-Great Lakes - Duluth",
+        "count" : "1141"
+      }, {
+        "item" : "Nebraska-Gulf - Texas",
+        "count" : "963"
+      }, {
+        "item" : "Illinois-Atlantic Coast",
+        "count" : "920"
+      }, {
+        "item" : "Montana-Great Lakes - Duluth",
+        "count" : "875"
+      }, {
+        "item" : "Minnesota-Gulf - Louisiana",
+        "count" : "730"
+      }, {
+        "item" : "Ohio-Great Lakes - Toledo",
+        "count" : "728"
+      }, {
+        "item" : "Indiana-Great Lakes - Toledo",
+        "count" : "728"
+      }, {
+        "item" : "Ohio-Gulf - Louisiana",
+        "count" : "725"
+      }, {
+        "item" : "Southeast-Gulf - Louisiana",
+        "count" : "725"
+      } ],
+      "smallest" : "Illinois-Atlantic Coast",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227984,
+    "name" : "OD Line",
+    "dataTypeName" : "line",
+    "description" : "The line feature between the origin and destination on the map.",
+    "fieldName" : "od_line",
+    "position" : 13,
+    "renderTypeName" : "line",
+    "tableColumnId" : 102539309,
+    "format" : { }
+  }, {
+    "id" : 472227985,
+    "name" : "Origin Bid",
+    "dataTypeName" : "number",
+    "description" : "The price at the origin.",
+    "fieldName" : "origin_bid",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539331,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "18.83",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.43",
+        "count" : "106"
+      }, {
+        "item" : "5.21",
+        "count" : "98"
+      }, {
+        "item" : "3.73",
+        "count" : "91"
+      }, {
+        "item" : "4.61",
+        "count" : "91"
+      }, {
+        "item" : "3.55",
+        "count" : "89"
+      }, {
+        "item" : "4.35",
+        "count" : "86"
+      }, {
+        "item" : "4",
+        "count" : "86"
+      }, {
+        "item" : "3.46",
+        "count" : "86"
+      }, {
+        "item" : "4.25",
+        "count" : "85"
+      }, {
+        "item" : "4.16",
+        "count" : "85"
+      }, {
+        "item" : "3.98",
+        "count" : "85"
+      }, {
+        "item" : "3.57",
+        "count" : "84"
+      }, {
+        "item" : "3.85",
+        "count" : "84"
+      }, {
+        "item" : "4.24",
+        "count" : "83"
+      }, {
+        "item" : "4.05",
+        "count" : "83"
+      }, {
+        "item" : "4.52",
+        "count" : "82"
+      }, {
+        "item" : "3.36",
+        "count" : "81"
+      }, {
+        "item" : "5.16",
+        "count" : "80"
+      }, {
+        "item" : "4.03",
+        "count" : "80"
+      }, {
+        "item" : "4.1",
+        "count" : "80"
+      } ],
+      "smallest" : "1.31",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227986,
+    "name" : "Destination Bid",
+    "dataTypeName" : "number",
+    "description" : "The price at the destination.",
+    "fieldName" : "destination_bid",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539340,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "25.1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "7.34",
+        "count" : "158"
+      }, {
+        "item" : "7.04",
+        "count" : "156"
+      }, {
+        "item" : "7.84",
+        "count" : "136"
+      }, {
+        "item" : "7.89",
+        "count" : "123"
+      }, {
+        "item" : "6.4",
+        "count" : "100"
+      }, {
+        "item" : "8.07",
+        "count" : "96"
+      }, {
+        "item" : "4.17",
+        "count" : "93"
+      }, {
+        "item" : "6.5",
+        "count" : "92"
+      }, {
+        "item" : "4.2",
+        "count" : "91"
+      }, {
+        "item" : "4.42",
+        "count" : "91"
+      }, {
+        "item" : "4.36",
+        "count" : "91"
+      }, {
+        "item" : "5.99",
+        "count" : "89"
+      }, {
+        "item" : "4.19",
+        "count" : "88"
+      }, {
+        "item" : "4.84",
+        "count" : "87"
+      }, {
+        "item" : "4.08",
+        "count" : "81"
+      }, {
+        "item" : "7.73",
+        "count" : "81"
+      }, {
+        "item" : "5.45",
+        "count" : "80"
+      }, {
+        "item" : "6.16",
+        "count" : "79"
+      }, {
+        "item" : "6.85",
+        "count" : "79"
+      }, {
+        "item" : "6.66",
+        "count" : "79"
+      } ],
+      "smallest" : "1.66",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : { }
+  }, {
+    "id" : 472227987,
+    "name" : "Price Spread",
+    "dataTypeName" : "number",
+    "description" : "The difference between the Destination Bid and the Origin Bid.",
+    "fieldName" : "price_spread",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102539343,
+    "cachedContents" : {
+      "non_null" : "35528",
+      "largest" : "7.65",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.98",
+        "count" : "248"
+      }, {
+        "item" : "0.87",
+        "count" : "234"
+      }, {
+        "item" : "0.86",
+        "count" : "224"
+      }, {
+        "item" : "0.92",
+        "count" : "224"
+      }, {
+        "item" : "1.08",
+        "count" : "222"
+      }, {
+        "item" : "0.85",
+        "count" : "221"
+      }, {
+        "item" : "0.79",
+        "count" : "221"
+      }, {
+        "item" : "0.9",
+        "count" : "220"
+      }, {
+        "item" : "0.96",
+        "count" : "218"
+      }, {
+        "item" : "0.94",
+        "count" : "218"
+      }, {
+        "item" : "1.15",
+        "count" : "216"
+      }, {
+        "item" : "0.74",
+        "count" : "216"
+      }, {
+        "item" : "1.11",
+        "count" : "216"
+      }, {
+        "item" : "1.06",
+        "count" : "213"
+      }, {
+        "item" : "0.89",
+        "count" : "212"
+      }, {
+        "item" : "0.88",
+        "count" : "209"
+      }, {
+        "item" : "0.82",
+        "count" : "209"
+      }, {
+        "item" : "1.17",
+        "count" : "209"
+      }, {
+        "item" : "0.93",
+        "count" : "209"
+      }, {
+        "item" : "0.84",
+        "count" : "208"
+      } ],
+      "smallest" : "-10.2",
+      "count" : "35528",
+      "cardinality" : "35528"
+    },
+    "format" : {
+      "precision" : "2"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "date",
+        "ascending" : false
+      } ]
+    },
+    "custom_fields" : {
+      "Publishing" : {
+        "Publishing Schedule" : "Weekly"
+      },
+      "Scope" : {
+        "Temporal Unit" : "Week",
+        "Temporal Coverage" : "2000 to present."
+      }
+    },
+    "rowIdentifier" : 472227988,
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "xrrb-7i7w",
+    "displayName" : "Peter Caffarelli",
+    "screenName" : "Peter Caffarelli",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : false,
+      "expression" : {
+        "columnId" : 472227972,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "xrrb-7i7w",
+    "displayName" : "Peter Caffarelli",
+    "screenName" : "Peter Caffarelli",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "grain", "prices", "price spread", "corn", "soybeans", "wheat" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

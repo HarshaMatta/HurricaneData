@@ -1,0 +1,12 @@
+[
+  {
+    "sector": "agriculture",
+    "name": "tree_nuts.csv",
+    "url": "https://www.ers.usda.gov/media/6512/tree-nuts-bearing-acreage-yield-gross-returns-per-acre-production-grower-price-and-supply-and-availability.csv",
+    "utc": "2026-11-17T10:10:54.404441+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/tree_nuts_3a3f2fb104a3.csv",
+    "sha256": "3a3f2fb104a36d2634df217fee9233abb58879542faad6c6f4f5f4e94c1604f7",
+    "bytes": 1457945
+  }
+]

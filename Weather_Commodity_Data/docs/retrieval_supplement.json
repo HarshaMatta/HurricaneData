@@ -1,0 +1,198 @@
+[
+  {
+    "sector": "other",
+    "name": "ehic-wtxb.csv",
+    "url": "https://agtransport.usda.gov/api/views/ehic-wtxb/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:54:29.649542+00:00",
+    "status": "failed",
+    "error": "unexpected CSV header"
+  },
+  {
+    "sector": "other",
+    "name": "7is6-abe5.csv",
+    "url": "https://agtransport.usda.gov/api/views/7is6-abe5/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:54:29.650285+00:00",
+    "status": "failed",
+    "error": "unexpected CSV header"
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2025.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1177737535",
+    "utc": "2026-11-17T09:54:29.650920+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2025_522a26678575.zip",
+    "sha256": "522a26678575b93bbc7e2c040760eead52c4aae484e0f353c603d5b1a0378faa",
+    "bytes": 13969454
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2024.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1065471230",
+    "utc": "2026-11-17T09:54:29.651598+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2024_cffa1d6011ca.zip",
+    "sha256": "cffa1d6011ca8272af9ba3ba0d0afa397d728ea4ce8d05abe96fe3fe6662adac",
+    "bytes": 14288420
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2023.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=969805139",
+    "utc": "2026-11-17T09:54:29.652284+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2023_e22179bf7efe.zip",
+    "sha256": "e22179bf7efe1b7f6ac25f8757e97d8d11c27de3638523da4166727f5d5652cb",
+    "bytes": 14000500
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2022.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=886632075",
+    "utc": "2026-11-17T09:54:29.653304+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2022_9807875a2892.zip",
+    "sha256": "9807875a28926cba482f935bece5cb865dfed8a3ebd70a3bf65c47e2dc8afb4f",
+    "bytes": 13773266
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2021.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=814922832",
+    "utc": "2026-11-17T09:54:29.654057+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2021_5255421af0d1.zip",
+    "sha256": "5255421af0d19274e852cd3a8eb6388b88e14238043487852d3cadc4edccd18d",
+    "bytes": 13278381
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2020.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=751356439",
+    "utc": "2026-11-17T09:54:33.533891+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2020_2c5154762e26.zip",
+    "sha256": "2c5154762e26cef8ad619a97a3d4346668713fe1d458b6e57ea79e43ead2381f",
+    "bytes": 13523263
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2019.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=694284436",
+    "utc": "2026-11-17T09:54:33.579108+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2019_99663eea4a90.zip",
+    "sha256": "99663eea4a9002d30ce9064fb0d5225558f9f43d632c760dd23f2f5b6a4e00f9",
+    "bytes": 14299439
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2018.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=642564849",
+    "utc": "2026-11-17T09:54:35.121948+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2018_199b5823aeb4.zip",
+    "sha256": "199b5823aeb4cf7f9c885a2bd75282d6c4efbdaad11f88730292cae2007398ae",
+    "bytes": 13792963
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2017.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=592992943",
+    "utc": "2026-11-17T09:54:35.154798+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2017_de1c6f9d473f.zip",
+    "sha256": "de1c6f9d473f7e467e21ce7acc261a61d24cb8f45d9d8d50e038dddfa8a55cab",
+    "bytes": 13593253
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2016.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=547016749",
+    "utc": "2026-11-17T09:54:35.196382+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2016_7390da5dc7cb.zip",
+    "sha256": "7390da5dc7cbd82bab49cc7c2a6a5d18830c8d58c80b1745511ef979e4138f00",
+    "bytes": 13258115
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2015.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=505283161",
+    "utc": "2026-11-17T09:54:35.240404+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2015_1c82e75749fe.zip",
+    "sha256": "1c82e75749fe949f65dd41e9c00bd78afbc5a7c582756e990bbd4fcfd6c7a2c0",
+    "bytes": 12880727
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2014.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=468452453",
+    "utc": "2026-11-17T09:54:35.343694+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2014_e6a4d7aec713.zip",
+    "sha256": "e6a4d7aec7138bd3701694db0f44b347e354fed05e628458649ed0bb1db398b9",
+    "bytes": 12945045
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2013.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=387418681",
+    "utc": "2026-11-17T09:54:40.927860+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2013_022385e38e85.zip",
+    "sha256": "022385e38e8598d4d93c529a8efafba1a073e18e4e6dac20d7c615741e58a342",
+    "bytes": 13101983
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2012.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=318479612",
+    "utc": "2026-11-17T09:54:40.947630+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2012_5c5711c9317b.zip",
+    "sha256": "5c5711c9317bb24621f83831df68cb82f5215cf90abc913db0f9f3920760abaf",
+    "bytes": 12748750
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2011.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=318479607",
+    "utc": "2026-11-17T09:54:41.260499+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2011_bc24f1c2a133.zip",
+    "sha256": "bc24f1c2a1332668b9b78156bc612bd286f323d72be19acace7bf023814ff1b6",
+    "bytes": 8846689
+  },
+  {
+    "sector": "energy",
+    "name": "ERCOT_2010.zip",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=318479603",
+    "utc": "2026-11-17T09:54:41.287109+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/energy/ERCOT_2010_c5bd52346cc6.zip",
+    "sha256": "c5bd52346cc6644abdf65dbf452060fef6dac40f4b79c151726f3d3c8c4c8fe0",
+    "bytes": 1292145
+  },
+  {
+    "sector": "agriculture",
+    "name": "feed_grains.csv",
+    "url": "https://www.ers.usda.gov/media/5766/feed-grains-yearbook-tables-all-years.csv",
+    "utc": "2026-11-17T09:54:44.888168+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/feed_grains_55d31533eb78.csv",
+    "sha256": "55d31533eb7808da7db30da3ded82e29421c8b605a15b18e760ab4cd2656b8c5",
+    "bytes": 18853834
+  },
+  {
+    "sector": "soft_commodities",
+    "name": "citrus.csv",
+    "url": "https://www.ers.usda.gov/media/6502/citrus-production-bearing-acreage-yield-equivalent-on-tree-returns-juice.csv",
+    "utc": "2026-11-17T09:54:44.953562+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/soft_commodities/citrus_ea4cc863655f.csv",
+    "sha256": "ea4cc863655f88ccab15d5137b372589289c4d082b43c240b4ac64cb6c99dbca",
+    "bytes": 1956523
+  }
+]

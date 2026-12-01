@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>North American HURDAT2 Climatology Map</title>
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <!-- TOP HEADER BAR (56px, bold METRIC & PERIOD labels, no BASIN dropdown) -->
+  <header class="app-header">
+    <div class="header-left">
+      <div class="brand-badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" />
+          <path d="M4 6h.01" />
+          <path d="M2.29 9.62A10 10 0 1 0 21.31 8.35" />
+          <path d="M16.24 7.76A6 6 0 1 0 8.23 16.67" />
+          <path d="M12 18h.01" />
+          <path d="M17.99 11.66A6 6 0 0 1 15.77 16.67" />
+          <circle cx="12" cy="12" r="2" />
+          <path d="m13.41 10.59 5.66-5.66" />
+        </svg>
+      </div>
+      <div class="header-title-block">
+        <h1 class="header-metric-title" id="header-metric-title">Eligible Storm Count</h1>
+        <p class="header-context-subtitle" id="header-context-subtitle">Atlantic Basin · Satellite Era (1966–2025)</p>
+      </div>
+    </div>
+
+    <div class="header-selectors" role="toolbar" aria-label="Query parameters">
+      <div class="selector-item">
+        <label for="metric-select" class="control-label">Metric</label>
+        <select id="metric-select" class="ui-select" aria-label="Select climatology metric">
+          <!-- Populated from /api/catalog -->
+        </select>
+      </div>
+
+      <div class="selector-item" id="secondary-item" style="display: none;">
+        <label for="secondary-select" id="secondary-label" class="control-label">Category</label>
+        <select id="secondary-select" class="ui-select" aria-label="Select metric subgroup">
+          <!-- Populated dynamically -->
+        </select>
+      </div>
+
+      <div class="selector-item">
+        <label for="window-select" class="control-label">Period</label>
+        <select id="window-select" class="ui-select" aria-label="Select observation era or decade">
+          <optgroup label="Historical Eras" id="optgroup-eras">
+            <option value="since_1966" selected>Satellite Era (1966–2025)</option>
+            <option value="since_1944">Aircraft Recon (1944–2025)</option>
+            <option value="since_1851">Full HURDAT2 (1851–2025)</option>
+          </optgroup>
+          <optgroup label="Standalone Decades" id="optgroup-decades">
+            <!-- Populated from /api/catalog -->
+          </optgroup>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <!-- Notification Banner for API / Coverage Alerts -->
+  <div id="alert-banner" class="alert-banner" style="display: none;" role="status" aria-live="polite">
+    <span id="alert-message">Alert</span>
+    <button class="alert-close" id="alert-close" type="button" aria-label="Dismiss alert">&times;</button>
+  </div>
+
+  <!-- MAIN WORKSPACE: MAP + RIGHT INSPECTOR -->
+  <div class="app-main">
+    <!-- MAP VIEWPORT -->
+    <main class="map-pane" id="map-wrapper">
+      <canvas id="map-canvas" class="map-canvas"></canvas>
+
+      <!-- Floating Map Controls (Top-Right Vertical Pill: +, -, Reset View, Grid Toggle) -->
+      <div class="map-controls-floating" role="group" aria-label="Map viewport controls">
+        <button id="zoom-in-btn" class="map-ctrl-btn" type="button" title="Zoom in" aria-label="Zoom in">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </button>
+        <button id="zoom-out-btn" class="map-ctrl-btn" type="button" title="Zoom out" aria-label="Zoom out">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+          </svg>
+        </button>
+        <button id="reset-view-btn" class="map-ctrl-btn" type="button" title="Reset view" aria-label="Reset view">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+        </button>
+        <button id="toggle-grid-btn" class="map-ctrl-btn active" type="button" title="Toggle 1° grid lines" aria-label="Toggle 1° grid lines" aria-pressed="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="18" height="18" x="3" y="3" rx="2" />
+            <path d="M3 9h18" />
+            <path d="M3 15h18" />
+            <path d="M9 3v18" />
+            <path d="M15 3v18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- LARGER, HIGH-CONTRAST BOTTOM-LEFT LEGEND CARD -->
+      <div class="legend-card-floating" id="legend-card">
+        <div class="legend-header">
+          <span class="legend-title" id="legend-title">Eligible storm count</span>
+          <span class="legend-unit" id="legend-unit">storms</span>
+        </div>
+
+        <div class="legend-gradient-bar" id="legend-gradient"></div>
+
+        <div class="legend-ticks tabular-nums" id="legend-ticks">
+          <span>0</span><span>--</span><span>--</span><span>--</span><span>--</span>
+        </div>
+
+        <div class="legend-status-grid">
+          <div class="swatch-item">
+            <span class="swatch swatch-zero"></span>
+            <span>Valid 0</span>
+          </div>
+          <div class="swatch-item">
+            <span class="swatch swatch-noobs"></span>
+            <span>No Observations</span>
+          </div>
+          <div class="swatch-item">
+            <span class="swatch swatch-undefined"></span>
+            <span>Undefined</span>
+          </div>
+          <div class="swatch-item">
+            <span class="swatch swatch-nocov"></span>
+            <span>No Coverage</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Attribution -->
+      <div class="map-attribution">
+        Natural Earth · HURDAT2 NHC/NOAA
+      </div>
+
+      <!-- Hover Tooltip -->
+      <div id="hover-tooltip" class="hover-tooltip" style="opacity: 0;" role="tooltip">
+        <div class="tooltip-coord tabular-nums" id="tooltip-cell">--</div>
+        <div class="tooltip-val tabular-nums" id="tooltip-value">--</div>
+        <div class="tooltip-sub tabular-nums" id="tooltip-sample"></div>
+      </div>
+    </main>
+
+    <!-- RIGHT INSPECTOR SIDEBAR -->
+    <aside class="detail-pane" id="detail-pane" aria-label="Cell Climatology Inspector">
+      <!-- Empty State Placeholder -->
+      <div id="inspector-placeholder" class="inspector-placeholder" style="display: none;">
+        <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <path d="M3 9h18M9 21V9" />
+        </svg>
+        <h3>Select a Grid Cell</h3>
+        <p>Click any 1° × 1° cell on the map to inspect HURDAT2 intensity, translation speed, and heading statistics.</p>
+      </div>
+
+      <!-- Active Cell Inspection Content -->
+      <div id="inspector-content" class="inspector-content">
+        <!-- Inspector Header: 22px Bold Coordinates + Region Subtitle + Single Copy Button + Segmented Control -->
+        <div class="inspector-header">
+          <div class="inspector-title-row">
+            <div class="inspector-title-group">
+              <h2 id="cell-bounds-title" class="cell-coords-title tabular-nums">27–28°N · 91–90°W</h2>
+              <p id="cell-region" class="cell-region-subtitle">Central Gulf of Mexico · 1° × 1° Grid Cell</p>
+            </div>
+            <button id="copy-cell-btn" type="button" class="icon-btn" title="Copy cell summary" aria-label="Copy cell summary">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Segmented Control -->
+          <div class="segmented-track" role="tablist" aria-label="Cell Metrics">
+            <button class="segmented-btn active" type="button" role="tab" data-tab="intensity" aria-selected="true">Intensity</button>
+            <button class="segmented-btn" type="button" role="tab" data-tab="speed" aria-selected="false">Speed</button>
+            <button class="segmented-btn" type="button" role="tab" data-tab="direction" aria-selected="false">Direction</button>
+          </div>
+        </div>
+
+        <!-- Scrollable Tab Body -->
+        <div class="inspector-body">
+
+          <!-- ==================== TAB 1: INTENSITY ==================== -->
+          <section id="pane-intensity" class="tab-panel" role="tabpanel">
+            <div class="kpi-grid">
+              <div class="kpi-tile">
+                <div class="kpi-label">Eligible Storms</div>
+                <div id="stat-storm-count" class="kpi-value tabular-nums">--</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-label">Mean Peak Wind</div>
+                <div id="stat-mean-wind" class="kpi-value tabular-nums">--</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-label">Category Score</div>
+                <div id="stat-mean-score" class="kpi-value tabular-nums">--</div>
+              </div>
+            </div>
+
+            <div class="section-block">
+              <div class="section-header">
+                <h3 class="section-title">Intensity Breakdown</h3>
+                <span class="section-caption">Peak strength in cell</span>
+              </div>
+
+              <div class="card-table">
+                <table class="data-table" id="intensity-table">
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th class="num-col">Storms</th>
+                      <th class="num-col">Exactly</th>
+                      <th class="num-col">At Least</th>
+                    </tr>
+                  </thead>
+                  <tbody id="intensity-tbody" class="tabular-nums">
+                    <!-- 7 Saffir-Simpson rows -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- ==================== TAB 2: SPEED ==================== -->
+          <section id="pane-speed" class="tab-panel hidden" role="tabpanel">
+            <div class="kpi-grid">
+              <div class="kpi-tile">
+                <div class="kpi-label">Median Speed</div>
+                <div id="speed-hero-median" class="kpi-value tabular-nums">--</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-label">Middle 50%</div>
+                <div id="speed-hero-iqr" class="kpi-value kpi-value-range tabular-nums">--</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-label">Mean Speed</div>
+                <div id="speed-hero-mean" class="kpi-value tabular-nums">--</div>
+              </div>
+            </div>
+
+            <!-- Motion-Sample Summary Row + Popover -->
+            <div class="sample-context-row">
+              <span id="speed-sample-summary" class="sample-summary-text tabular-nums">-- motion segments · -- hrs tracked</span>
+              <button id="speed-info-btn" type="button" class="info-link-btn" aria-expanded="false" aria-controls="speed-info-popover">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 16v-4" />
+                  <path d="M12 8h.01" />
+                </svg>
+                <span id="speed-info-btn-label">Why -- storms?</span>
+              </button>
+              <div id="speed-info-popover" class="info-popover" role="dialog" aria-label="Motion segment scope">
+                <div class="info-popover-title">Motion Segment Scope</div>
+                <p id="speed-info-text" class="info-popover-body"></p>
+              </div>
+            </div>
+
+            <div class="section-block">
+              <div class="section-header">
+                <div>
+                  <h3 class="section-title">Speed Distribution</h3>
+                  <p class="section-sub">5-knot translation speed bins</p>
+                </div>
+                <div class="mini-toggle" role="group" aria-label="Speed view mode">
+                  <button type="button" class="mini-toggle-btn active" data-speed-view="chart">Bars</button>
+                  <button type="button" class="mini-toggle-btn" data-speed-view="table">Table</button>
+                </div>
+              </div>
+
+              <!-- Bars View -->
+              <div id="speed-bars-view" class="card-elevated">
+                <div id="speed-bars-container" class="speed-bars-list"></div>
+                <div id="speed-tail-collapse-wrapper" class="empty-bins-footer" style="display: none;">
+                  <button id="toggle-empty-bins-btn" type="button" class="inline-toggle-btn">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m7 15 5 5 5-5" />
+                      <path d="m7 9 5-5 5 5" />
+                    </svg>
+                    <span id="toggle-empty-bins-label">Show empty bins</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Table View -->
+              <div id="speed-table-view" class="card-table hidden">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Speed Bin</th>
+                      <th class="num-col">Hours</th>
+                      <th class="num-col">Share</th>
+                    </tr>
+                  </thead>
+                  <tbody id="speed-table-tbody" class="tabular-nums"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- ==================== TAB 3: DIRECTION ==================== -->
+          <section id="pane-direction" class="tab-panel hidden" role="tabpanel">
+            <div class="kpi-grid">
+              <div class="kpi-tile">
+                <div class="kpi-label">Prevailing</div>
+                <div id="stat-heading-mean" class="kpi-value kpi-value-dir tabular-nums">--</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-label">50% Arc Span</div>
+                <div id="stat-heading-arc" class="kpi-value tabular-nums">--</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-label">Consistency (R)</div>
+                <div id="stat-heading-r" class="kpi-value tabular-nums">--</div>
+              </div>
+            </div>
+
+            <!-- Arc Endpoints Strip + Info Popover -->
+            <div class="sample-context-row">
+              <div class="arc-endpoints-left">
+                <span class="arc-pill-indicator" aria-hidden="true"></span>
+                <span class="arc-endpoints-label">50% Arc Endpoints</span>
+                <span id="stat-heading-endpoints" class="arc-endpoints-value tabular-nums">--</span>
+              </div>
+              <button id="dir-info-btn" type="button" class="info-icon-btn" title="About circular statistics" aria-label="About circular statistics" aria-expanded="false" aria-controls="dir-info-popover">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 16v-4" />
+                  <path d="M12 8h.01" />
+                </svg>
+              </button>
+              <div id="dir-info-popover" class="info-popover" role="dialog" aria-label="Circular motion summary">
+                <div class="info-popover-title">Circular Motion Summary</div>
+                <p class="info-popover-body">
+                  Calculated from all eligible motion segments in the cell (unfiltered by intensity). The amber arc marks the tightest clockwise span containing 50% of storm-hours; <strong>R</strong> ranges from 0 (scattered) to 1 (unidirectional).
+                </p>
+              </div>
+            </div>
+
+            <div class="section-block">
+              <div class="section-header">
+                <div>
+                  <h3 class="section-title">Compass Sector Distribution</h3>
+                  <p class="section-sub">Hover any sector for heading share</p>
+                </div>
+                <div class="mini-toggle" role="group" aria-label="Direction view mode">
+                  <button type="button" class="mini-toggle-btn active" data-dir-view="rose">Rose</button>
+                  <button type="button" class="mini-toggle-btn" data-dir-view="table">Table</button>
+                </div>
+              </div>
+
+              <!-- Polar Compass Rose View -->
+              <div id="dir-rose-view" class="card-elevated rose-card">
+                <svg id="wind-rose-svg" viewBox="0 0 300 300" class="wind-rose-svg" role="img" aria-label="Polar compass rose of storm translation directions"></svg>
+                <div id="compass-hover-readout" class="compass-hover-readout tabular-nums">
+                  <span>Hover a wedge to inspect direction share</span>
+                </div>
+              </div>
+
+              <!-- Direction Table View -->
+              <div id="dir-table-view" class="card-table hidden">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Sector</th>
+                      <th class="num-col">Bearing</th>
+                      <th class="num-col">Share</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dir-table-tbody" class="tabular-nums"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    Copied cell summary to clipboard
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

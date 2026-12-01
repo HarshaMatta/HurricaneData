@@ -1,0 +1,22 @@
+[
+  {
+    "sector": "other",
+    "name": "ehs5-yac3.csv",
+    "url": "https://agtransport.usda.gov/api/views/ehs5-yac3/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:57:12.780006+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/ehs5-yac3_ea5bd0fcc345.csv",
+    "sha256": "ea5bd0fcc3453ebed7f910b9db72117861cd51e9f6127d00adb6d93c4e266cfd",
+    "bytes": 13805
+  },
+  {
+    "sector": "other",
+    "name": "ehs5-yac3.json",
+    "url": "https://agtransport.usda.gov/api/views/ehs5-yac3.json",
+    "utc": "2026-11-17T09:57:12.781039+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/ehs5-yac3_2e7a2446de69.json",
+    "sha256": "2e7a2446de697d3437896ac04e8c110fd7f69d96cb34287a920e99ade1f30378",
+    "bytes": 13687
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "sector": "forestry",
+    "name": "public_prices.csv.gz",
+    "url": "https://mihiarc.github.io/stumpage-us/data/public_prices.csv.gz",
+    "utc": "2026-11-17T10:01:18.968043+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/forestry/public_prices.csv_2fdd7c4c04c9.gz",
+    "sha256": "2fdd7c4c04c9c3301be0ac16379157dad1a89111f800fc5b7536aec6f7166bbc",
+    "bytes": 2559248
+  }
+]

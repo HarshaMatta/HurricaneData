@@ -1,0 +1,259 @@
+{
+  "id" : "7is6-abe5",
+  "name" : "Bulk Grain Ocean Freight Rate Spreads",
+  "assetType" : "chart",
+  "attribution" : "O'Neil Commodity Consulting",
+  "averageRating" : 0,
+  "category" : "Bulk",
+  "createdAt" : 1557950028,
+  "description" : "The data shows the cost of shipping grain from the U.S. Gulf and Pacific Northwest to Japan in dollar per metric ton.",
+  "diciBackend" : false,
+  "displayType" : "visualization_canvas_chart",
+  "domainCName" : "agtransport.usda.gov",
+  "downloadCount" : 28,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1573147956,
+  "locked" : false,
+  "modifyingViewUid" : "ehs5-yac3",
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 31587692,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1559082582,
+  "publicationGroup" : 15627212,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1793898988,
+  "rowsUpdatedBy" : "aiqt-4thn",
+  "tableId" : 15627212,
+  "totalTimesRated" : 0,
+  "viewCount" : 4825,
+  "viewLastModified" : 1559158199,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1707246375,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 6137103,
+    "submissionObject" : "internal_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1707246375,
+    "targetAudience" : "internal",
+    "workflowId" : 4623,
+    "submissionOutcomeApplication" : {
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "3mx6-c7gm",
+      "displayName" : "Deen Olowolayemo"
+    }
+  }, {
+    "reviewedAt" : 1558483481,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 595175,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1558351046,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "hnmi-8jer",
+      "displayName" : "Adam"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1558483481,
+      "failureCount" : 0,
+      "startedAt" : 1558483481,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "3mx6-c7gm",
+      "displayName" : "Deen Olowolayemo"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "displayFormat" : {
+    "visualizationCanvasMetadata" : {
+      "vifs" : [ {
+        "configuration" : {
+          "viewSourceDataLink" : true,
+          "showDimensionLabels" : true,
+          "axisLabels" : {
+            "left" : "Dollars per metric ton"
+          },
+          "xAxisScalingMode" : "fit",
+          "showValueLabels" : false,
+          "dimensionLabelAreaSize" : -77
+        },
+        "series" : [ {
+          "unit" : {
+            "other" : "Ocean freight rates",
+            "one" : "Ocean freight rates"
+          },
+          "color" : {
+            "highlight" : "#cccccc",
+            "primary" : "#f98d27"
+          },
+          "type" : "timelineChart",
+          "dataSource" : {
+            "measure" : {
+              "aggregationFunction" : "sum",
+              "columnName" : "gulf_pnw_spread"
+            },
+            "precision" : "none",
+            "orderBy" : {
+              "parameter" : "dimension",
+              "sort" : "asc"
+            },
+            "filters" : [ {
+              "function" : "noop",
+              "isHidden" : false,
+              "columnName" : "date"
+            }, {
+              "function" : "noop",
+              "isHidden" : false,
+              "columnName" : "month"
+            } ],
+            "type" : "socrata.soql",
+            "dimension" : {
+              "columnName" : "date"
+            },
+            "datasetUid" : "ehs5-yac3"
+          }
+        }, {
+          "unit" : {
+            "other" : "Ocean freight rates",
+            "one" : "Ocean freight rates"
+          },
+          "color" : {
+            "secondary" : "#5b9ec9",
+            "highlight" : "#cccccc",
+            "primary" : "#5b9ec9"
+          },
+          "type" : "flyout",
+          "dataSource" : {
+            "measure" : {
+              "aggregationFunction" : "sum",
+              "columnName" : "gulf_to_japan"
+            },
+            "precision" : "none",
+            "orderBy" : {
+              "parameter" : "dimension",
+              "sort" : "asc"
+            },
+            "filters" : [ {
+              "function" : "noop",
+              "isHidden" : false,
+              "columnName" : "date"
+            }, {
+              "function" : "noop",
+              "isHidden" : false,
+              "columnName" : "month"
+            } ],
+            "type" : "socrata.soql",
+            "dimension" : {
+              "columnName" : "date"
+            },
+            "datasetUid" : "ehs5-yac3"
+          }
+        }, {
+          "unit" : {
+            "other" : "Ocean freight rates",
+            "one" : "Ocean freight rates"
+          },
+          "color" : {
+            "secondary" : "#2d82af",
+            "highlight" : "#cccccc",
+            "primary" : "#2d82af"
+          },
+          "type" : "flyout",
+          "dataSource" : {
+            "measure" : {
+              "aggregationFunction" : "sum",
+              "columnName" : "pnw_to_japan"
+            },
+            "precision" : "none",
+            "orderBy" : {
+              "parameter" : "dimension",
+              "sort" : "asc"
+            },
+            "filters" : [ {
+              "function" : "noop",
+              "isHidden" : false,
+              "columnName" : "date"
+            }, {
+              "function" : "noop",
+              "isHidden" : false,
+              "columnName" : "month"
+            } ],
+            "type" : "socrata.soql",
+            "dimension" : {
+              "columnName" : "date"
+            },
+            "datasetUid" : "ehs5-yac3"
+          }
+        } ],
+        "format" : {
+          "type" : "visualization_interchange_format",
+          "version" : 3
+        },
+        "description" : "This chart shows the difference (spread) between rates from the U.S. Gulf and PNW to Japan. ",
+        "id" : "9817b191-dc02-4af0-842f-575245b4a6b9",
+        "title" : "Bulk Grain Ocean Freight Rate Spreads"
+      } ],
+      "filters" : [ {
+        "function" : "noop",
+        "isHidden" : false,
+        "columnName" : "date"
+      }, {
+        "function" : "noop",
+        "isHidden" : false,
+        "columnName" : "month"
+      } ],
+      "version" : 1
+    }
+  },
+  "grants" : [ {
+    "inherited" : true,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfClass" : "",
+    "rdfSubject" : "0",
+    "custom_fields" : {
+      "Publishing" : {
+        "Publishing Schedule" : "Monthly"
+      }
+    },
+    "rowIdentifier" : "0",
+    "availableDisplayTypes" : [ "visualization" ]
+  },
+  "owner" : {
+    "id" : "3mx6-c7gm",
+    "displayName" : "Deen Olowolayemo",
+    "screenName" : "Deen Olowolayemo",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "3mx6-c7gm",
+    "displayName" : "Deen Olowolayemo",
+    "screenName" : "Deen Olowolayemo",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "flags" : [ "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

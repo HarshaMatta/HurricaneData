@@ -1,0 +1,212 @@
+{
+  "dataset_name": "North American Tropical Cyclone Climatology",
+  "version": "1.0.0",
+  "created_at_utc": "2026-11-22T22:49:32.280848+00:00",
+  "build_duration_seconds": 10.28,
+  "peak_memory_mb": 295.1,
+  "grid": {
+    "latitude_min": 0,
+    "latitude_max": 70,
+    "longitude_min": -180,
+    "longitude_max": -30,
+    "cell_size_deg": 1.0,
+    "lat_cells": 70,
+    "lon_cells": 150,
+    "total_cells": 10500,
+    "convention": "lower_inclusive_upper_exclusive"
+  },
+  "basins": {
+    "atlantic": {
+      "coverage_start": 1851,
+      "coverage_end": 2025,
+      "source_file": "hurdat2-1851-2025-092326.txt",
+      "source_sha256": "75202780ce56c8458f16fbef5fb8a026b99b00878dbb95c458211b3e6ef125b4",
+      "total_storms": 1988,
+      "total_fixes": 55524,
+      "eligible_fixes": 45739,
+      "excluded_fixes": 9785,
+      "excluded_breakdown": {
+        "EX": 6444,
+        "LO": 1775,
+        "DB": 315,
+        "SS": 758,
+        "SD": 355,
+        "WV": 138
+      },
+      "wind_status_inconsistencies": 0
+    },
+    "pacific": {
+      "coverage_start": 1949,
+      "coverage_end": 2025,
+      "source_file": "hurdat2-nepac-1949-2025-092926.txt",
+      "source_sha256": "caece626f7038db64a803a73f5985b563693f0130f3ff16b4b0a0a93c7aa0507",
+      "total_storms": 1262,
+      "total_fixes": 32060,
+      "eligible_fixes": 28134,
+      "excluded_fixes": 3926,
+      "excluded_breakdown": {
+        "LO": 3407,
+        "EX": 163,
+        "ET": 2,
+        "DB": 332,
+        "SD": 8,
+        "SS": 9,
+        "WV": 5
+      },
+      "wind_status_inconsistencies": 3
+    }
+  },
+  "windows": {
+    "since_1851": {
+      "start_year": 1851,
+      "end_year": 2025,
+      "label": "Full Historical HURDAT2 Record"
+    },
+    "since_1944": {
+      "start_year": 1944,
+      "end_year": 2025,
+      "label": "Aircraft Reconnaissance Era"
+    },
+    "since_1966": {
+      "start_year": 1966,
+      "end_year": 2025,
+      "label": "Satellite Era"
+    },
+    "1850s": {
+      "start_year": 1850,
+      "end_year": 1859,
+      "label": "Calendar Decade 1850s"
+    },
+    "1860s": {
+      "start_year": 1860,
+      "end_year": 1869,
+      "label": "Calendar Decade 1860s"
+    },
+    "1870s": {
+      "start_year": 1870,
+      "end_year": 1879,
+      "label": "Calendar Decade 1870s"
+    },
+    "1880s": {
+      "start_year": 1880,
+      "end_year": 1889,
+      "label": "Calendar Decade 1880s"
+    },
+    "1890s": {
+      "start_year": 1890,
+      "end_year": 1899,
+      "label": "Calendar Decade 1890s"
+    },
+    "1900s": {
+      "start_year": 1900,
+      "end_year": 1909,
+      "label": "Calendar Decade 1900s"
+    },
+    "1910s": {
+      "start_year": 1910,
+      "end_year": 1919,
+      "label": "Calendar Decade 1910s"
+    },
+    "1920s": {
+      "start_year": 1920,
+      "end_year": 1929,
+      "label": "Calendar Decade 1920s"
+    },
+    "1930s": {
+      "start_year": 1930,
+      "end_year": 1939,
+      "label": "Calendar Decade 1930s"
+    },
+    "1940s": {
+      "start_year": 1940,
+      "end_year": 1949,
+      "label": "Calendar Decade 1940s"
+    },
+    "1950s": {
+      "start_year": 1950,
+      "end_year": 1959,
+      "label": "Calendar Decade 1950s"
+    },
+    "1960s": {
+      "start_year": 1960,
+      "end_year": 1969,
+      "label": "Calendar Decade 1960s"
+    },
+    "1970s": {
+      "start_year": 1970,
+      "end_year": 1979,
+      "label": "Calendar Decade 1970s"
+    },
+    "1980s": {
+      "start_year": 1980,
+      "end_year": 1989,
+      "label": "Calendar Decade 1980s"
+    },
+    "1990s": {
+      "start_year": 1990,
+      "end_year": 1999,
+      "label": "Calendar Decade 1990s"
+    },
+    "2000s": {
+      "start_year": 2000,
+      "end_year": 2009,
+      "label": "Calendar Decade 2000s"
+    },
+    "2010s": {
+      "start_year": 2010,
+      "end_year": 2019,
+      "label": "Calendar Decade 2010s"
+    },
+    "2020s": {
+      "start_year": 2020,
+      "end_year": 2025,
+      "label": "Calendar Decade 2020s"
+    }
+  },
+  "era_labels": {
+    "atlantic": {
+      "since_1851": "Full Historical HURDAT2 Record (1851\u20132025)",
+      "since_1944": "Aircraft Reconnaissance Era (1944\u20132025)",
+      "since_1966": "Satellite Era (1966\u20132025)"
+    },
+    "pacific": {
+      "since_1851": "Calendar Window (Coverage begins 1949\u20132025)",
+      "since_1944": "Calendar Window (Coverage begins 1949\u20132025)",
+      "since_1966": "Satellite Era (1966\u20132025)"
+    }
+  },
+  "categories": [
+    "TD",
+    "TS",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "speed_bins": [
+    "0-5",
+    "5-10",
+    "10-15",
+    "15-20",
+    "20-25",
+    "25-30",
+    "30-35",
+    "35-40",
+    "40-45",
+    "45-50",
+    "50-55",
+    "55-60",
+    "60+"
+  ],
+  "compass_sectors": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ]
+}

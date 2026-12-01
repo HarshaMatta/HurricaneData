@@ -24,6 +24,11 @@ This document tracks all primary datasets used in the Hurricane Climatology proj
   - 1,988 unique storms across 175 seasons
   - 55,524 total observations (1851-06-25 to 2025-11-01)
   - Overlap window (1980–2025): 738 storms, 21,335 observations
+- **Standardized Processed Datasets**:
+  - `data/processed/north_atlantic/hurdat2/storms.parquet` (49,571 bytes, SHA-256: `36ba9cd1815fa800b3016a25785eca0a395bcc661aa2c4b8cf4b17ab46d57304`): Storm-level metadata across 1,988 cyclones (1851–2025).
+  - `data/processed/north_atlantic/hurdat2/observations.parquet` (740,010 bytes, SHA-256: `c2548afbb6e89a6b9bf49aa6561531b09bbf76cdf9ae402c4c636a05ef0a2ca8`): 55,524 empirical best-track observation fixes. Zero synthetic interpolations.
+- **Validation Suite**:
+  - [docs/hurdat2_validation_report.md](hurdat2_validation_report.md) (All 7/7 invariants passed).
 
 ### IBTrACS (NOAA NCEI)
 - **Description**: International Best Track Archive for Climate Stewardship. Merges best track data from all Regional Specialized Meteorological Centers (RSMCs) and Tropical Cyclone Warning Centers (TCWCs).

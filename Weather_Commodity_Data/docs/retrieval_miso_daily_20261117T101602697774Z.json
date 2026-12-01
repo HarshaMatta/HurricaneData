@@ -1,0 +1,722 @@
+[
+  {
+    "name": "MISO_20250101_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250101_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:14:58.682128+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250102_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250102_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:14:58.683036+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250103_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250103_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:14:58.683948+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250104_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250104_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:14:58.684549+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250105_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250105_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:14:58.685338+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250106_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250106_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:03.231352+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250107_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250107_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:03.271313+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250108_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250108_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:03.302988+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250109_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250109_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:03.319163+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250110_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250110_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:03.339667+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250111_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250111_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:07.511563+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250112_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250112_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:07.586637+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250113_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250113_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:07.612936+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250114_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250114_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:07.613505+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250115_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250115_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:07.617334+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250116_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250116_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:10.685886+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250117_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250117_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:10.747517+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250118_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250118_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:10.751551+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250119_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250119_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:10.758994+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250120_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250120_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:10.779043+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250121_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250121_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:13.947201+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250122_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250122_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:14.188388+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250123_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250123_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:14.211107+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250124_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250124_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:14.271392+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250125_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250125_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:14.320436+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250126_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250126_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:17.439266+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250127_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250127_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:17.523811+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250128_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250128_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:17.540064+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250129_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250129_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:17.567415+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250130_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250130_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:17.573707+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250131_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250131_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:20.964229+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250201_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250201_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:21.034943+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250202_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250202_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:21.043244+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250203_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250203_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:21.055015+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250204_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250204_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:21.071078+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250205_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250205_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:24.263499+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250206_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250206_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:24.283003+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250207_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250207_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:24.430259+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250208_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250208_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:24.503201+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250209_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250209_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:24.515261+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250210_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250210_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:27.599552+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250211_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250211_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:27.623199+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250212_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250212_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:27.635105+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250213_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250213_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:27.639399+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250214_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250214_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:27.646972+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250215_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250215_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:31.355007+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250216_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250216_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:31.360961+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250217_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250217_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:31.367946+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250218_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250218_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:31.401040+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250219_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250219_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:31.438976+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250220_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250220_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:35.099078+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250221_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250221_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:35.175104+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250222_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250222_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:35.203005+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250223_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250223_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:35.211820+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250224_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250224_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:35.215265+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250225_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250225_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:38.191114+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250226_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250226_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:38.287832+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250227_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250227_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:38.327128+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250228_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250228_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:38.335123+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250301_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250301_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:38.363005+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250302_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250302_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:41.543483+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250303_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250303_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:41.591065+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250304_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250304_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:41.620386+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250305_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250305_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:41.623269+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250306_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250306_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:41.683168+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250307_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250307_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:45.455154+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250308_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250308_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:45.511759+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250309_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250309_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:45.527169+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250310_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250310_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:45.539798+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250311_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250311_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:45.540450+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250312_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250312_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:48.687333+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250313_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250313_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:48.803224+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250314_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250314_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:48.827095+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250315_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250315_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:48.835268+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250316_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250316_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:48.836209+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250317_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250317_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:51.899305+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250318_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250318_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:51.919215+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250319_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250319_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:51.971182+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250320_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250320_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:52.007346+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250321_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250321_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:52.008869+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250322_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250322_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:55.275110+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250323_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250323_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:55.287054+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250324_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250324_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:55.327580+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250325_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250325_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:55.328339+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250326_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250326_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:55.335082+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250327_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250327_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:58.791136+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250328_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250328_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:58.819132+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250329_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250329_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:58.872022+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250330_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250330_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:58.890999+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  },
+  {
+    "name": "MISO_20250331_final.csv",
+    "url": "https://docs.misoenergy.org/marketreports/20250331_rt_lmp_final.csv",
+    "sector": "energy",
+    "utc": "2026-11-17T10:15:58.918989+00:00",
+    "status": "failed",
+    "error": "unexpected daily schema"
+  }
+]

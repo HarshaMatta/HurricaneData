@@ -1,0 +1,102 @@
+[
+  {
+    "sector": "agriculture",
+    "name": "g92w-8cn7.csv",
+    "url": "https://agtransport.usda.gov/api/views/g92w-8cn7/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:57:41.351469+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/g92w-8cn7_f204f88e2050.csv",
+    "sha256": "f204f88e2050b0ca787184f91dd2483a4e2a3915565238aad8b7463b15c4813c",
+    "bytes": 6460331
+  },
+  {
+    "sector": "agriculture",
+    "name": "g92w-8cn7.json",
+    "url": "https://agtransport.usda.gov/api/views/g92w-8cn7.json",
+    "utc": "2026-11-17T09:57:41.356967+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/g92w-8cn7_132bac797641.json",
+    "sha256": "132bac7976413d7894a68fa4658a21acf7936822917867138aeccdb48aa4f774",
+    "bytes": 26696
+  },
+  {
+    "sector": "agriculture",
+    "name": "v85y-3hep.csv",
+    "url": "https://agtransport.usda.gov/api/views/v85y-3hep/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:57:41.360123+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/v85y-3hep_1d8a1af529ee.csv",
+    "sha256": "1d8a1af529ee0c058ad0818343f36314becd5cac2c0698565c5d1d37622a92ea",
+    "bytes": 5069852
+  },
+  {
+    "sector": "agriculture",
+    "name": "v85y-3hep.json",
+    "url": "https://agtransport.usda.gov/api/views/v85y-3hep.json",
+    "utc": "2026-11-17T09:57:41.363277+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/v85y-3hep_fac07fd939e0.json",
+    "sha256": "fac07fd939e03322817a971623c3f9757a57fd5fa77c65467c92fd8bf9ac88e9",
+    "bytes": 31972
+  },
+  {
+    "sector": "agriculture",
+    "name": "an4w-mnp7.csv",
+    "url": "https://agtransport.usda.gov/api/views/an4w-mnp7/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:57:41.364226+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/an4w-mnp7_f1e4a259362d.csv",
+    "sha256": "f1e4a259362d3554a0b1c6177e8cbf93ba7c6c6af5537663e7fd0bd692272f32",
+    "bytes": 7736247
+  },
+  {
+    "sector": "agriculture",
+    "name": "an4w-mnp7.json",
+    "url": "https://agtransport.usda.gov/api/views/an4w-mnp7.json",
+    "utc": "2026-11-17T09:57:41.366369+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/agriculture/an4w-mnp7_892f3d4c20e7.json",
+    "sha256": "892f3d4c20e7290f0267d6a268b18985321af81073e82c4c880aaee6f69ec74e",
+    "bytes": 28946
+  },
+  {
+    "sector": "other",
+    "name": "cvu8-kpyk.csv",
+    "url": "https://agtransport.usda.gov/api/views/cvu8-kpyk/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:57:41.369302+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/cvu8-kpyk_a52874ec81c7.csv",
+    "sha256": "a52874ec81c76c4edd1569471703495aa9d175af940d25e6d89ae6668a0e8483",
+    "bytes": 1064421
+  },
+  {
+    "sector": "other",
+    "name": "cvu8-kpyk.json",
+    "url": "https://agtransport.usda.gov/api/views/cvu8-kpyk.json",
+    "utc": "2026-11-17T09:57:41.589387+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/cvu8-kpyk_52c0f36d70cf.json",
+    "sha256": "52c0f36d70cf6acca68178322021fc77b25b93ad4b8321c653ecb4b341c99887",
+    "bytes": 22426
+  },
+  {
+    "sector": "other",
+    "name": "dtp5-fwp8.csv",
+    "url": "https://agtransport.usda.gov/api/views/dtp5-fwp8/rows.csv?accessType=DOWNLOAD",
+    "utc": "2026-11-17T09:57:41.599410+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/dtp5-fwp8_b0b0a503e8bc.csv",
+    "sha256": "b0b0a503e8bca01d1bca863a0a31dd7619a86af984fd20436f4e7dea00cc5137",
+    "bytes": 47901
+  },
+  {
+    "sector": "other",
+    "name": "dtp5-fwp8.json",
+    "url": "https://agtransport.usda.gov/api/views/dtp5-fwp8.json",
+    "utc": "2026-11-17T09:57:41.600427+00:00",
+    "status": "saved",
+    "path": "data/raw/commodity_prices/other/dtp5-fwp8_e8d4f9b0f695.json",
+    "sha256": "e8d4f9b0f695e3215817a07fa77039088a6ad6759db16bf9a32403246c553565",
+    "bytes": 11853
+  }
+]
